@@ -162,6 +162,8 @@ For each feature in `features.md`, produce a dedicated section:
 - Expected results after each critical step
 - Edge cases and limitations the user should be aware of
 
+For a requested translation, follow the [localised manual procedure](references/localised-manual.md). Keep the source instruction, named market and corresponding control together. A translated caption cannot substitute for an unchecked control label.
+
 ### Step 5: Generate Role-Based Workflows
 
 If `user_stories.md` is present, define workflows per user role:

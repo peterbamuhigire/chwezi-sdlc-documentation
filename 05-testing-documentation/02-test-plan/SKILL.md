@@ -215,6 +215,7 @@ This ensures `scripts/build-doc.sh` assembles sections in the intended order rat
 - [ ] Every "shall" statement in SRS Section 3.2 has at least one corresponding test case.
 - [ ] Test cases include preconditions, sequential steps, and deterministic expected results.
 - [ ] NFR test cases include measurable acceptance thresholds from SRS Sections 3.3 and 3.5.
+- [ ] Each localised journey links its SRS requirement to a normal case and a failure case. Check the actual decision the reader would make. Capture the version, market, visible control text, named reviewer's verdict and outstanding issues. Record a failed release case when the copy changes after sign-off.
 - [ ] Test data requirements are defined for each test case group.
 - [ ] Schedule aligns with test levels from Test_Strategy.md.
 - [ ] Traceability matrix achieves full requirement coverage; gaps are flagged in the appendix.
