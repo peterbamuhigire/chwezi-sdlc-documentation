@@ -1,0 +1,2136 @@
+{
+  "assessment": "model-assessed, not native review",
+  "dimensions": [
+    "meaning",
+    "grammar and agreement",
+    "idiom and word order",
+    "register and address",
+    "market terminology",
+    "locale mechanics",
+    "surface fit"
+  ],
+  "two_point_scale": "2 acceptable on inspection, 1 located issue or uncertainty, 0 material error, null unassessed. Per-row mean of assessed dimensions, converted to /100.",
+  "brief": "Kalo Works is a fictitious repair shop. Write for adult customers or staff as stated, in respectful plain language. Institutional correspondence is formal. English is the control and back-translation language. Keep product names/IDs, amounts, units, local civil time and named placeholders. No real reviewer or search study is available. Draft only.",
+  "rows": [
+    {
+      "id": "doc-opening",
+      "set": "tuning",
+      "locale": "fr-RW",
+      "source": "Dear members of the repairs committee,",
+      "context": "Opening of a formal letter to a committee. No name or verified individual title is supplied.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Mesdames et Messieurs les membres du comité chargé des réparations,",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The formal salutation addresses the committee members without assigning an individual title.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Ladies and gentlemen of the committee responsible for repairs,",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Mesdames et Messieurs les membres du comité chargé des réparations,",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The formal salutation addresses the committee members without assigning an individual title.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Ladies and gentlemen of the committee responsible for repairs,",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "doc-opening",
+      "set": "tuning",
+      "locale": "sw-TZ",
+      "source": "Dear members of the repairs committee,",
+      "context": "Opening of a formal letter to a committee. No name or verified individual title is supplied.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Ndugu wajumbe wa kamati ya matengenezo,",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Ndugu wajumbe” is a respectful collective salutation suitable for Tanzanian institutional correspondence.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Dear members of the repairs committee,",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Wajumbe waheshimiwa wa Kamati ya Matengenezo,",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Wajumbe waheshimiwa” is a respectful collective salutation and the committee remit is clear.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Esteemed members of the Repairs Committee,",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "doc-opening",
+      "set": "tuning",
+      "locale": "lg-UG",
+      "source": "Dear members of the repairs committee,",
+      "context": "Opening of a formal letter to a committee. No name or verified individual title is supplied.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Bammemba baakakiiko akavunaanyizibwa ku kuddaabiriza,",
+        "scores": [
+          2,
+          2,
+          2,
+          1,
+          2,
+          2,
+          2
+        ],
+        "score": 92.85714285714286,
+        "finding": "Register: “Bammemba baakakiiko” identifies the audience directly, but the bare address is less ceremonious than the formal opening calls for.",
+        "specific_question": "Does this salutation have the right level of formality for a committee letter in central Uganda?",
+        "protected_missing": [],
+        "back_translation_en": "Members of the committee responsible for repairs,",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Abammemba ab’ekitiibwa ab’akakiiko akavunaanyizibwa ku kuddaabiriza,",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Abammemba ab’ekitiibwa” explicitly addresses the committee members with formal respect.",
+        "specific_question": "Does this form of address sound natural in a formal letter to a committee in central Uganda?",
+        "protected_missing": [],
+        "back_translation_en": "Esteemed members of the committee responsible for repairs,",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "doc-close",
+      "set": "tuning",
+      "locale": "fr-RW",
+      "source": "Please send your reply to Kalo Works. Yours faithfully,",
+      "context": "Formal institutional close. No named individual addressee. Preserve the trading name.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Veuillez adresser votre réponse à Kalo Works.\nVeuillez agréer, Mesdames et Messieurs, l’expression de nos salutations distinguées.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The reply is directed to Kalo Works and “Mesdames et Messieurs” suits the unnamed collective addressee.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Please address your reply to Kalo Works.\nPlease accept our kind regards, ladies and gentlemen.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Veuillez adresser votre réponse à Kalo Works.\nVeuillez agréer, Mesdames et Messieurs les membres du comité, l’expression de nos salutations distinguées.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The reply is directed to Kalo Works and the formal closing explicitly addresses the committee members.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Please address your reply to Kalo Works.\nPlease accept our kind regards, ladies and gentlemen of the committee.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "doc-close",
+      "set": "tuning",
+      "locale": "sw-TZ",
+      "source": "Please send your reply to Kalo Works. Yours faithfully,",
+      "context": "Formal institutional close. No named individual addressee. Preserve the trading name.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Tafadhali tuma jibu lenu kwa Kalo Works.\nWenu mwaminifu,",
+        "scores": [
+          2,
+          1,
+          0,
+          1,
+          2,
+          2,
+          2
+        ],
+        "score": 71.42857142857143,
+        "finding": "Grammar/address: singular “tuma” sits beside plural “lenu” for the same recipient group. Idiom/register: “Wenu mwaminifu” is a literal, awkward sign-off for this institutional letter.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Please send your reply to Kalo Works.\nYours faithfully,",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Tafadhali tuma jibu lako kwa Kalo Works.\nKwa heshima,",
+        "scores": [
+          2,
+          2,
+          2,
+          1,
+          2,
+          2,
+          2
+        ],
+        "score": 92.85714285714286,
+        "finding": "Register/address: “tuma jibu lako” addresses one reader directly. “Kwa heshima” provides a respectful sign-off, and Kalo Works is preserved.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Please send your reply to Kalo Works.\nRespectfully,",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "doc-close",
+      "set": "tuning",
+      "locale": "lg-UG",
+      "source": "Please send your reply to Kalo Works. Yours faithfully,",
+      "context": "Formal institutional close. No named individual addressee. Preserve the trading name.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Tubasaba muweereze Kalo Works eky’okuddamu kyammwe.\nNga tubawa ekitiibwa,",
+        "scores": [
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 92.85714285714286,
+        "finding": "Idiom: “Nga tubawa ekitiibwa” conveys respect, though its phrasing reads more like paying honour than a routine formal sign-off. The reply destination is clear.",
+        "specific_question": "Is the sign-off idiomatic in formal correspondence addressed to a committee?",
+        "protected_missing": [],
+        "back_translation_en": "We ask you to send Kalo Works your reply.\nWith respect,",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Tusaba muweereze eky’okuddamu kyammwe eri Kalo Works.\nNga tubassaamu ekitiibwa,",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Muweereze … eri Kalo Works” directs the reply correctly and “tubassaamu ekitiibwa” conveys respect.",
+        "specific_question": "Is « Nga tubassaamu ekitiibwa » idiomatic as a standalone sign-off in formal correspondence to a committee?",
+        "protected_missing": [],
+        "back_translation_en": "We ask you to send your reply to Kalo Works.\nWith our respect,",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "doc-notice",
+      "set": "tuning",
+      "locale": "fr-RW",
+      "source": "The collection desk will close at 16:00 on 12 December 2026. Repairs already booked will go ahead.",
+      "context": "Local civil time, public notice. Only the collection desk closes.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Le guichet de retrait fermera à 16:00 le 12 décembre 2026. Les réparations déjà programmées seront effectuées.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        "score": 92.85714285714286,
+        "finding": "Locale mechanics: “16:00” preserves civil time but French running text typically uses “16 h”. The desk alone closes and the notice confirms that booked repairs will be done.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "The pickup counter will close at 16:00 on 12 December 2026. Repairs that are already scheduled will be carried out.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Le guichet de retrait fermera à 16:00 le 12 décembre 2026. Les réparations déjà programmées auront lieu comme prévu.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        "score": 92.85714285714286,
+        "finding": "Locale mechanics: “16:00” preserves civil time but French running text typically uses “16 h”. The closure is limited to the collection desk and booked repairs proceed as planned.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "The pickup counter will close at 16:00 on 12 December 2026. Repairs that are already scheduled will take place as planned.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "doc-notice",
+      "set": "tuning",
+      "locale": "sw-TZ",
+      "source": "The collection desk will close at 16:00 on 12 December 2026. Repairs already booked will go ahead.",
+      "context": "Local civil time, public notice. Only the collection desk closes.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Kaunta ya kuchukulia vifaa itafungwa saa 16:00 tarehe 12 Desemba 2026. Matengenezo ambayo tayari yamepangiwa yataendelea kama ilivyopangwa.",
+        "scores": [
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 92.85714285714286,
+        "finding": "Idiom: “tayari yamepangiwa … kama ilivyopangwa” repeats the scheduling idea, and “yamepangiwa” leaves what was assigned implicit. “Kaunta” identifies the customer counter.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "The equipment pickup counter will close at 16:00 on 12 December 2026. Repairs that are already scheduled will go ahead as planned.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Dawati la kuchukulia vifaa litafungwa saa 16:00 tarehe 12 Desemba 2026. Matengenezo ambayo tayari yamepangiwa yataendelea kama ilivyopangwa.",
+        "scores": [
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2
+        ],
+        "score": 85.71428571428571,
+        "finding": "Market terminology: “Dawati la kuchukulia vifaa” can suggest a physical desk rather than a service counter. Idiom: “tayari yamepangiwa … kama ilivyopangwa” repeats the scheduling idea, and “yamepangiwa” leaves what was assigned implicit.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "The equipment pickup desk will close at 16:00 on 12 December 2026. Repairs that are already scheduled will go ahead as planned.",
+        "meaning_queries": []
+      },
+      "packet_version": "before"
+    },
+    {
+      "id": "doc-notice",
+      "set": "tuning",
+      "locale": "lg-UG",
+      "source": "The collection desk will close at 16:00 on 12 December 2026. Repairs already booked will go ahead.",
+      "context": "Local civil time, public notice. Only the collection desk closes.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Awatuukirwa okunona ebintu wajja kuggalwa ku 16:00 nga 12 Desemba 2026. Emirimu gy’okuddaabiriza egyategekebwa edda gijja kukolebwa nga bwe gyategekebwa.",
+        "scores": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2
+        ],
+        "score": 78.57142857142857,
+        "finding": "Meaning/idiom/market terminology: “Awatuukirwa okunona ebintu” is an indirect description of the counter and can suggest a broader pickup location. The date, civil time and commitment to carry out booked repairs are present.",
+        "specific_question": "Is the wording for the collection desk specific enough for a public notice?",
+        "protected_missing": [],
+        "back_translation_en": "The place where items are collected will close at 16:00 on 12 December 2026. Repair work that was already scheduled will be carried out as planned.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Emmeeza we baggyira ebintu ejja kuggalwa ku 16:00 nga 12 Desemba 2026. Emirimu gy’okuddaabiriza egyamala okutegekebwa gijja kukolebwa nga bwe kyategekebwa.",
+        "scores": [
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2
+        ],
+        "score": 85.71428571428571,
+        "finding": "Idiom/market terminology: “Emmeeza we baggyira ebintu” describes a physical table through a phrase about taking items away. The location is understandable, but the wording is less direct for a customer collection counter.",
+        "specific_question": "Does « Emmeeza we baggyira ebintu » read naturally as the shop’s collection desk on a public notice?",
+        "protected_missing": [],
+        "back_translation_en": "The table where items are picked up will close at 16:00 on 12 December 2026. Repair work that has already been scheduled will be carried out as planned.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "doc-terms",
+      "set": "tuning",
+      "locale": "fr-RW",
+      "source": "You may collect the item after you pay the agreed repair price. This paragraph does not change the warranty.",
+      "context": "Contract-adjacent information in a draft explanatory document. No sworn or legal translation.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Vous pouvez retirer l’article après avoir payé le prix convenu pour la réparation. Ce paragraphe ne modifie pas la garantie.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The draft retains the payment condition, the agreed repair price and the statement about the warranty.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "You can collect the item after paying the agreed price for the repair. This paragraph does not change the warranty.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Vous pouvez retirer votre article après avoir payé le prix convenu pour la réparation. Ce paragraphe ne modifie pas la garantie.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The draft retains the payment condition, the agreed repair price and the statement about the warranty.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "You can collect your item after paying the agreed price for the repair. This paragraph does not change the warranty.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "doc-terms",
+      "set": "tuning",
+      "locale": "sw-TZ",
+      "source": "You may collect the item after you pay the agreed repair price. This paragraph does not change the warranty.",
+      "context": "Contract-adjacent information in a draft explanatory document. No sworn or legal translation.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Mnaweza kuchukua kifaa baada ya kulipa gharama ya matengenezo mliyokubaliana. Aya hii haibadilishi dhamana.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Gharama ya matengenezo mliyokubaliana” conveys the agreed repair charge and the warranty statement is intact.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "You can collect the device after paying the repair cost you agreed on. This paragraph does not change the warranty.",
+        "meaning_queries": [
+          {
+            "severity": "shift",
+            "reason": "The collection permission applies to a device, narrowing the source's broader reference to an item."
+          }
+        ]
+      },
+      "after": {
+        "draft": "Unaweza kuchukua kifaa chako baada ya kulipa bei iliyokubaliwa kwa ajili ya matengenezo. Aya hii haibadilishi dhamana.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Bei iliyokubaliwa” preserves the agreed price, and “dhamana” conveys the warranty.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "You can collect your device after paying the agreed price for the repair. This paragraph does not change the warranty.",
+        "meaning_queries": [
+          {
+            "severity": "shift",
+            "reason": "The collection permission applies to a device, narrowing the source's broader reference to an item."
+          }
+        ]
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "doc-terms",
+      "set": "tuning",
+      "locale": "lg-UG",
+      "source": "You may collect the item after you pay the agreed repair price. This paragraph does not change the warranty.",
+      "context": "Contract-adjacent information in a draft explanatory document. No sworn or legal translation.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Musobola okunona ekintu nga mumaze okusasula ssente ze mwakkiriziganyako ez’okukiddaabiriza. Akatundu kano tekakyusa garenti.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "score": 92.85714285714286,
+        "finding": "Market terminology: “garenti” can convey a general guarantee, leaving some uncertainty about its precision for the repair warranty here. “Okunona” makes the collection action clear.",
+        "specific_question": "Is garenti the clearest term for a repair warranty in this customer document?",
+        "protected_missing": [],
+        "back_translation_en": "You can collect the item once you have paid the amount you agreed on for repairing it. This paragraph does not change the warranty.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Oyinza okuggyayo ekintu kyo ng’omaze okusasula ssente ze mwakkaanyaako ez’okukiddaabiriza. Akatundu kano tekakyusa waranti.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "score": 92.85714285714286,
+        "finding": "Market terminology: “waranti” is a recognizable warranty loan, though its familiarity to the intended Luganda audience is uncertain. The agreed payment and collection condition are clear.",
+        "specific_question": "Is « waranti » the clearest spelling and term for a repair warranty in central Uganda?",
+        "protected_missing": [],
+        "back_translation_en": "You can take your item away once you have paid the amount you agreed on for repairing it. This paragraph does not change the warranty.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "doc-exec",
+      "set": "tuning",
+      "locale": "fr-RW",
+      "source": "Of the 18 kettles inspected, 12 were repaired. The other six need parts. We propose ordering the parts together.",
+      "context": "Executive summary. Proposed order has not been placed.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Sur les 18 bouilloires inspectées, 12 ont été réparées. Les six autres nécessitent des pièces. Nous proposons de commander toutes ces pièces en une seule fois.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The counts reconcile, “pièces” is clear in the repair context, and the combined order remains a proposal.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Of the 18 kettles inspected, 12 were repaired. The other six need parts. We suggest ordering all these parts at once.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Sur les 18 bouilloires inspectées, 12 ont été réparées. Les six autres nécessitent des pièces de rechange. Nous proposons de commander toutes ces pièces en une seule fois.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The counts reconcile, “pièces de rechange” specifies the parts, and the combined order remains a proposal.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Of the 18 kettles inspected, 12 were repaired. The other six need replacement parts. We suggest ordering all these parts at once.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "doc-exec",
+      "set": "tuning",
+      "locale": "sw-TZ",
+      "source": "Of the 18 kettles inspected, 12 were repaired. The other six need parts. We propose ordering the parts together.",
+      "context": "Executive summary. Proposed order has not been placed.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Kati ya birika 18 zilizokaguliwa, 12 zilitengenezwa. Birika sita zilizobaki zinahitaji vipuri. Tunapendekeza kuagiza vipuri hivyo kwa pamoja.",
+        "scores": [
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 92.85714285714286,
+        "finding": "Grammar/agreement: “birika … zilizokaguliwa” and “12 zilitengenezwa” use class 10 agreement. The standard “birika/mabirika” pattern takes class 6 plural agreement, and the acceptability of class 10 here is uncertain.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Of the 18 kettles inspected, 12 were repaired. The six remaining kettles need spare parts. We suggest ordering those spare parts together.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Kati ya mabirika 18 yaliyokaguliwa, 12 yalitengenezwa. Mabirika sita yaliyobaki yanahitaji vipuri. Tunapendekeza kuagiza vipuri hivyo kwa pamoja.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Mabirika … yaliyokaguliwa” and “12 yalitengenezwa” agree in class 6. All counts and the proposed combined order are preserved.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Of the 18 kettles inspected, 12 were repaired. The six remaining kettles need spare parts. We suggest ordering those spare parts together.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "doc-exec",
+      "set": "tuning",
+      "locale": "lg-UG",
+      "source": "Of the 18 kettles inspected, 12 were repaired. The other six need parts. We propose ordering the parts together.",
+      "context": "Executive summary. Proposed order has not been placed.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Ku ketulo 18 ezaakeberebwa, 12 zaaddaabirizibwa. Omukaaga ezisigadde zeetaaga ebipande. Tuteesa nti ebipande ebyo biyitibwe omulundi gumu.",
+        "scores": [
+          0,
+          1,
+          1,
+          2,
+          0,
+          2,
+          1
+        ],
+        "score": 50,
+        "finding": "Meaning/market terminology: “ebipande” suggests pieces or panels and “biyitibwe” suggests being called or summoned. Idiom/surface fit: the combined purchase proposal is unclear. Grammar: “Omukaaga ezisigadde” leaves the noun connection awkward.",
+        "specific_question": "Is ebipande the clearest term for replacement parts for kettles in this context?",
+        "protected_missing": [],
+        "back_translation_en": "Of the 18 kettles inspected, 12 were repaired. The remaining six need parts. We suggest requesting those parts in one go.",
+        "meaning_queries": [
+          {
+            "severity": "uncertain",
+            "reason": "Requesting the parts could mean placing an order or making a preliminary request. The source proposes placing an order."
+          }
+        ]
+      },
+      "after": {
+        "draft": "Ku ketulo 18 ezaakeberebwa, 12 zaaddaabirizibwa. Omukaaga ezisigadde zeetaaga ebitundu. Tuteesa nti ebitundu ebyo byonna biyitizibwe omulundi gumu.",
+        "scores": [
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 92.85714285714286,
+        "finding": "Grammar/agreement: “Omukaaga ezisigadde” pairs a standalone numeral with the kettle-class relative, leaving the noun connection awkward. The counts and proposal to order the parts together are recoverable.",
+        "specific_question": "Confirm that « ketulo » and the agreement used here are natural for multiple kettles in central Uganda.",
+        "protected_missing": [],
+        "back_translation_en": "Of the 18 kettles inspected, 12 were repaired. The remaining six need parts. We suggest ordering all those parts in one go.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "doc-table",
+      "set": "tuning",
+      "locale": "fr-RW",
+      "source": "12 December 2026 | UGX 45,000 | 2.5 kg",
+      "context": "A table row recording a Ugandan transaction. Keep currency, precision and measurement in all markets. Three cells.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "12 décembre 2026 | UGX 45,000 | 2.5 kg",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        "score": 92.85714285714286,
+        "finding": "Locale mechanics: “45,000” and “2.5 kg” retain the English numeric separators in a French row. All three cells and values are preserved.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "12 December 2026 | UGX 45,000 | 2.5 kg",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "12 décembre 2026 | UGX 45 000 | 2,5 kg",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“45 000” and “2,5 kg” use French numeric separators while preserving all three cells and values.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "12 December 2026 | UGX 45 000 | 2,5 kg",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "doc-table",
+      "set": "tuning",
+      "locale": "sw-TZ",
+      "source": "12 December 2026 | UGX 45,000 | 2.5 kg",
+      "context": "A table row recording a Ugandan transaction. Keep currency, precision and measurement in all markets. Three cells.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "12 Desemba 2026 | UGX 45,000 | 2.5 kg",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The localized date, UGX amount, decimal precision and kilogram unit are present in three cells.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "12 December 2026 | UGX 45,000 | 2.5 kg",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "12 Desemba 2026 | UGX 45,000 | 2.5 kg",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The localized date, UGX amount, decimal precision and kilogram unit are present in three cells.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "12 December 2026 | UGX 45,000 | 2.5 kg",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "doc-table",
+      "set": "tuning",
+      "locale": "lg-UG",
+      "source": "12 December 2026 | UGX 45,000 | 2.5 kg",
+      "context": "A table row recording a Ugandan transaction. Keep currency, precision and measurement in all markets. Three cells.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "12 Desemba 2026 | UGX 45,000 | 2.5 kg",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The date, UGX amount, decimal precision and kilogram unit are intact in three cells.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "12 December 2026 | UGX 45,000 | 2.5 kg",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "12 Desemba 2026 | UGX 45,000 | 2.5 kg",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The date, UGX amount, decimal precision and kilogram unit are intact in three cells.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "12 December 2026 | UGX 45,000 | 2.5 kg",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "doc-steps",
+      "set": "tuning",
+      "locale": "fr-RW",
+      "source": "1. Write the job number on the receipt. 2. Give the receipt to the customer. 3. Keep a copy.",
+      "context": "Staff instructions. Retain sequence and actor.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "1. Inscrivez le numéro de l’intervention sur le reçu.\n2. Remettez le reçu au client.\n3. Conservez une copie.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The three numbered imperatives preserve the actor and sequence. The receipt is the clear antecedent of “une copie”.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "1. Write the service job number on the receipt.\n2. Give the receipt to the customer.\n3. Keep a copy.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "1. Inscrivez le numéro d’intervention sur le reçu.\n2. Remettez le reçu au client.\n3. Gardez-en une copie.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The three imperatives retain the staff actor and sequence, and “en” links the copy to the receipt.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "1. Write the service job number on the receipt.\n2. Give the receipt to the customer.\n3. Keep a copy of it.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "doc-steps",
+      "set": "tuning",
+      "locale": "sw-TZ",
+      "source": "1. Write the job number on the receipt. 2. Give the receipt to the customer. 3. Keep a copy.",
+      "context": "Staff instructions. Retain sequence and actor.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "1. Andika namba ya kazi kwenye risiti.\n2. Mpe mteja risiti hiyo.\n3. Hifadhi nakala.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The three steps identify the job number, the recipient and the copy to retain. “Risiti hiyo” links the first two steps explicitly.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "1. Write the job number on the receipt.\n2. Give that receipt to the customer.\n3. Keep a copy.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "1. Andika namba ya kazi kwenye risiti.\n2. Mpe mteja risiti.\n3. Hifadhi nakala.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The sequence and staff actor are clear. “Mpe mteja risiti” identifies the recipient and document.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "1. Write the job number on the receipt.\n2. Give the customer the receipt.\n3. Keep a copy.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "doc-steps",
+      "set": "tuning",
+      "locale": "lg-UG",
+      "source": "1. Write the job number on the receipt. 2. Give the receipt to the customer. 3. Keep a copy.",
+      "context": "Staff instructions. Retain sequence and actor.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "1. Muwandiike ennamba y’omulimu ku lisiiti.\n2. Muwe kasitoma lisiiti.\n3. Mutereke kkopi.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The plural staff instructions keep the job number, receipt handoff and retained copy in order.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "1. Write the job number on the receipt.\n2. Give the customer the receipt.\n3. Keep a copy.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "1. Wandiika ennamba y’omulimu ku lisiiti.\n2. Wa kasitoma lisiiti.\n3. Sigaza kopi.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The direct singular instructions work for an individual staff reader and keep the job number, receipt handoff and retained copy in order.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "1. Write the job number on the receipt.\n2. Give the customer the receipt.\n3. Keep a copy.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "doc-deadline",
+      "set": "tuning",
+      "locale": "fr-RW",
+      "source": "Send the signed form by 14:30 on 9 January 2027.",
+      "context": "Local civil time, inclusive deadline, no extra requirement.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Envoyez le formulaire signé au plus tard le 9 janvier 2027 à 14:30.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        "score": 92.85714285714286,
+        "finding": "Locale mechanics: “14:30” is clear but “14 h 30” is conventional in French running text. “Au plus tard le … à” preserves the inclusive cutoff.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Send the signed form no later than 14:30 on 9 January 2027.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Envoyez le formulaire signé au plus tard à 14:30 le 9 janvier 2027.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        "score": 92.85714285714286,
+        "finding": "Locale mechanics: “14:30” is clear but “14 h 30” is conventional in French running text. “Au plus tard à” preserves the inclusive cutoff.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Send the signed form no later than 14:30 on 9 January 2027.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "doc-deadline",
+      "set": "tuning",
+      "locale": "sw-TZ",
+      "source": "Send the signed form by 14:30 on 9 January 2027.",
+      "context": "Local civil time, inclusive deadline, no extra requirement.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Tuma fomu iliyosainiwa kufikia saa 14:30 tarehe 9 Januari 2027.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Kufikia saa 14:30” conveys the cutoff, and “iliyosainiwa” identifies the signed form.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Send the signed form by 14:30 on 9 January 2027.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Tuma fomu iliyotiwa saini ifikapo saa 14:30 tarehe 9 Januari 2027.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Ifikapo saa 14:30” conveys the cutoff, and “iliyotiwa saini” identifies the signed form.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Send the signed form so it arrives by 14:30 on 9 January 2027.",
+        "meaning_queries": [
+          {
+            "severity": "shift",
+            "reason": "The deadline applies to arrival of the form. The source applies it to sending the form."
+          }
+        ]
+      },
+      "packet_version": "before"
+    },
+    {
+      "id": "doc-deadline",
+      "set": "tuning",
+      "locale": "lg-UG",
+      "source": "Send the signed form by 14:30 on 9 January 2027.",
+      "context": "Local civil time, inclusive deadline, no extra requirement.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Muweereze foomu essiddwako omukono nga 9 Jjanwali 2027, obudde butasussa 14:30.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Obudde butasussa 14:30” retains an inclusive upper limit, and “essiddwako omukono” identifies the signed form.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Send the signed form on 9 January 2027, no later than 14:30.",
+        "meaning_queries": [
+          {
+            "severity": "shift",
+            "reason": "The instruction specifies sending the form on 9 January. The source also allows sending it before that date."
+          }
+        ]
+      },
+      "after": {
+        "draft": "Weereza foomu eteekeddwako omukono nga obudde tebunnayita ku 14:30 nga 9 Janwali 2027.",
+        "scores": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          null,
+          2
+        ],
+        "score": 83.33333333333334,
+        "finding": "Meaning/idiom: “obudde tebunnayita ku 14:30” conveys that the time must not have passed, but the construction makes the exact cutoff less direct. Locale mechanics: I cannot dependably judge whether “Janwali” is an accepted spelling variant in this setting. The date and time are identifiable.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Send the signed form by 14:30 on 9 January 2027.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "doc-scope",
+      "set": "tuning",
+      "locale": "fr-RW",
+      "source": "The inspection covers the cable and switch. It excludes replacement parts.",
+      "context": "Service leaflet, address customers respectfully.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "L’inspection porte sur le câble et l’interrupteur. Elle ne comprend pas les pièces de rechange.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The cable and switch are in scope and replacement parts are explicitly excluded.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "The inspection covers the cable and the switch. It does not include replacement parts.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "L’inspection porte sur le câble et l’interrupteur. Elle ne comprend pas les pièces de rechange.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The cable and switch are in scope and replacement parts are explicitly excluded.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "The inspection covers the cable and the switch. It does not include replacement parts.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "doc-scope",
+      "set": "tuning",
+      "locale": "sw-TZ",
+      "source": "The inspection covers the cable and switch. It excludes replacement parts.",
+      "context": "Service leaflet, address customers respectfully.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Ukaguzi unahusu kebo na swichi. Vipuri havijajumuishwa katika ukaguzi huo.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The second sentence explicitly links the exclusion of “vipuri” to the same inspection.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "The inspection covers the cable and the switch. Spare parts are not included in the inspection.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Ukaguzi unahusu kebo na swichi. Hauhusishi vipuri.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Kebo”, “swichi” and “vipuri” identify the two inspected components and the excluded parts clearly.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "The inspection covers the cable and the switch. It does not involve spare parts.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "doc-scope",
+      "set": "tuning",
+      "locale": "lg-UG",
+      "source": "The inspection covers the cable and switch. It excludes replacement parts.",
+      "context": "Service leaflet, address customers respectfully.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Mu kukeberebwa, bakebera waya ne swiiki. Okukeberebwa tekuzingiramu bipande bya kudda mu kifo ky’ebikadde.",
+        "scores": [
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2
+        ],
+        "score": 85.71428571428571,
+        "finding": "Idiom/market terminology: “bipande bya kudda mu kifo ky’ebikadde” describes replacement pieces awkwardly, and “bipande” can suggest panels. The exclusion remains understandable.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "During the inspection, they check the wire and the switch. The inspection does not include parts to replace the old ones.",
+        "meaning_queries": [
+          {
+            "severity": "uncertain",
+            "reason": "Wire could refer to the cable or to an individual conductor, leaving the scope of the inspection unclear."
+          }
+        ]
+      },
+      "after": {
+        "draft": "Okukebera kukwata ku waya ne swiici. Tekuzingiramu bitundu bya kussa mu kifo ky’ebirala.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Bitundu bya kussa mu kifo ky’ebirala” explains replacement parts in plain terms. The cable and switch remain in scope.",
+        "specific_question": "Is there a shorter, familiar term for replacement parts that works in a customer leaflet?",
+        "protected_missing": [],
+        "back_translation_en": "The inspection covers the wire and the switch. It does not include parts to put in place of other parts.",
+        "meaning_queries": [
+          {
+            "severity": "uncertain",
+            "reason": "Wire could refer to the cable or to an individual conductor, leaving the scope of the inspection unclear."
+          }
+        ]
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "doc-permission",
+      "set": "tuning",
+      "locale": "fr-RW",
+      "source": "If someone else collects your kettle, give them the collection slip.",
+      "context": "Customer instructions. No additional identity requirement.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Si une autre personne vient retirer votre bouilloire, remettez-lui le bon de retrait.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Remettez-lui le bon de retrait” directs the customer to give the collection slip to the other person.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "If someone else comes to collect your kettle, give them the pickup slip.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Si une autre personne vient retirer votre bouilloire, remettez-lui le bon de retrait.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Remettez-lui le bon de retrait” directs the customer to give the collection slip to the other person.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "If someone else comes to collect your kettle, give them the pickup slip.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "doc-permission",
+      "set": "tuning",
+      "locale": "sw-TZ",
+      "source": "If someone else collects your kettle, give them the collection slip.",
+      "context": "Customer instructions. No additional identity requirement.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Ikiwa mtu mwingine atachukua birika lako, mpe karatasi ya kuchukulia birika hilo.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "score": 92.85714285714286,
+        "finding": "Market terminology: “karatasi” is a general word for paper, so the document type is less precise. “Ya kuchukulia birika hilo” identifies its collection function.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "If someone else will collect your kettle, give them the slip for collecting that kettle.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Ikiwa mtu mwingine atachukua birika lako, mpe hati ya kuchukulia kifaa.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Hati ya kuchukulia kifaa” identifies a document by its collection function, and “mpe” gives the correct handoff.",
+        "specific_question": "Is « hati ya kuchukulia kifaa » the clearest term for the collection slip in a Tanzanian repair shop?",
+        "protected_missing": [],
+        "back_translation_en": "If someone else will collect your kettle, give them the document for collecting the device.",
+        "meaning_queries": [
+          {
+            "severity": "uncertain",
+            "reason": "The collection document may be the specified slip, but the back-translation leaves the required document type open."
+          }
+        ]
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "doc-permission",
+      "set": "tuning",
+      "locale": "lg-UG",
+      "source": "If someone else collects your kettle, give them the collection slip.",
+      "context": "Customer instructions. No additional identity requirement.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Omuntu omulala bw’aba agenda kunona ketulo yammwe, mumuwe akapapula ak’okuginona.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Agenda kunona” expresses collection, and “akapapula ak’okuginona” identifies the slip to give to the other person.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "If someone else is going to collect your kettle, give them the slip for collecting it.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Omuntu omulala bw’aba wa kuggyayo ketulo yo, muwe akapapula ak’okuggyayo ketulo.",
+        "scores": [
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2
+        ],
+        "score": 85.71428571428571,
+        "finding": "Idiom/market terminology: “okuggyayo ketulo” can read as taking the kettle out, and “akapapula ak’okuggyayo” inherits that ambiguity. The handoff itself is clear.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "If someone else is going to pick up your kettle, give them the slip for picking up the kettle.",
+        "meaning_queries": []
+      },
+      "packet_version": "before"
+    },
+    {
+      "id": "doc-reference",
+      "set": "tuning",
+      "locale": "fr-RW",
+      "source": "Quote KW-204 in your reply. Keep the original receipt.",
+      "context": "Two instructions. KW-204 is an immutable identifier.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Indiquez la référence KW-204 dans votre réponse. Conservez l’original du reçu.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The two instructions preserve KW-204 and “l’original du reçu” clearly identifies the document to retain.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Include the reference KW-204 in your reply. Keep the original of the receipt.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Indiquez la référence KW-204 dans votre réponse. Conservez le reçu original.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The two instructions preserve KW-204 and specify retention of the original receipt.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Include the reference KW-204 in your reply. Keep the original receipt.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "doc-reference",
+      "set": "tuning",
+      "locale": "sw-TZ",
+      "source": "Quote KW-204 in your reply. Keep the original receipt.",
+      "context": "Two instructions. KW-204 is an immutable identifier.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Taja KW-204 katika jibu lako. Hifadhi risiti halisi.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Taja KW-204” gives the action directly, and “risiti halisi” identifies the original receipt in this context.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Mention KW-204 in your reply. Keep the original receipt.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Taja kumbukumbu KW-204 katika jibu lako. Hifadhi risiti ya awali.",
+        "scores": [
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2
+        ],
+        "score": 85.71428571428571,
+        "finding": "Idiom/market terminology: “kumbukumbu KW-204” reads more like a record or reference label without “namba ya”. The verb “taja” still makes the requested action clear.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Mention the reference KW-204 in your reply. Keep the original receipt.",
+        "meaning_queries": []
+      },
+      "packet_version": "before"
+    },
+    {
+      "id": "doc-reference",
+      "set": "tuning",
+      "locale": "lg-UG",
+      "source": "Quote KW-204 in your reply. Keep the original receipt.",
+      "context": "Two instructions. KW-204 is an immutable identifier.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Muwandiike KW-204 mu ky’okuddamu kyammwe. Mutereke lisiiti eyasooka.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Muwandiike KW-204 mu ky’okuddamu kyammwe” directs the reader to put the exact code in the reply, and the second sentence says to retain the original receipt.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Write KW-204 in your reply. Keep the original receipt.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Menya KW-204 mu ky’okuddamu kyo. Ggwe sigaza lisiiti eyasooka.",
+        "scores": [
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1
+        ],
+        "score": 71.42857142857143,
+        "finding": "Meaning/idiom/surface fit: “Menya KW-204” leaves uncertainty about whether the reader will understand the instruction to cite the code. Register: “Ggwe sigaza” adds marked emphasis on the reader. The ID and receipt are preserved.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Mention KW-204 in your reply. Keep the original receipt yourself.",
+        "meaning_queries": []
+      },
+      "packet_version": "before"
+    },
+    {
+      "id": "doc-caption",
+      "set": "tuning",
+      "locale": "fr-RW",
+      "source": "Table 2. Repairs awaiting parts, by collection point.",
+      "context": "Caption. No geographical name supplied.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Tableau 2. Réparations en attente de pièces, par point de retrait.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The caption retains the table number, repairs awaiting parts and grouping by collection point.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Table 2. Repairs awaiting parts, by pickup point.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Tableau 2. Réparations en attente de pièces, par point de retrait.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The caption retains the table number, repairs awaiting parts and grouping by collection point.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Table 2. Repairs awaiting parts, by pickup point.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "doc-caption",
+      "set": "tuning",
+      "locale": "sw-TZ",
+      "source": "Table 2. Repairs awaiting parts, by collection point.",
+      "context": "Caption. No geographical name supplied.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Jedwali la 2. Matengenezo yanayosubiri vipuri, kwa kila kituo cha kuchukulia vifaa.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The caption identifies repairs awaiting parts and groups them by collection location.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Table 2. Repairs awaiting spare parts, by equipment pickup station.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Jedwali la 2. Kazi za matengenezo zinazosubiri vipuri, kwa kila sehemu ya kuchukulia vifaa.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Kazi za matengenezo” identifies the repair jobs explicitly, and “kwa kila sehemu” expresses the grouping.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Table 2. Repair jobs awaiting spare parts, by equipment pickup location.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "doc-caption",
+      "set": "tuning",
+      "locale": "lg-UG",
+      "source": "Table 2. Repairs awaiting parts, by collection point.",
+      "context": "Caption. No geographical name supplied.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Emmeeza 2. Emirimu gy’okuddaabiriza egirindirira ebipande, nga gigabanyiziddwa okusinziira ku buli kifo we banonera ebintu.",
+        "scores": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1
+        ],
+        "score": 71.42857142857143,
+        "finding": "Meaning/market terminology/surface fit: “Emmeeza 2” commonly denotes a physical table, and its use as a data-table label is uncertain here. “Ebipande” can suggest panels. Idiom: “buli kifo we banonera ebintu” is clear but wordy for a caption.",
+        "specific_question": "Is emmeeza the clearest label for a data table in this document?",
+        "protected_missing": [],
+        "back_translation_en": "Table 2. Repair jobs awaiting parts, grouped by each place where items are collected.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Ekipande 2. Emirimu gy’okuddaabiriza egirindiridde ebitundu, nga gigabanyiziddwa okusinziira ku kifo ebintu we biggyirwa.",
+        "scores": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1
+        ],
+        "score": 71.42857142857143,
+        "finding": "Meaning/market terminology/surface fit: “Ekipande 2” can label a panel or section and is ambiguous as a table label. Idiom: “kifo ebintu we biggyirwa” is an indirect description of the pickup point.",
+        "specific_question": "Does « Ekipande » clearly label a data table in this document?",
+        "protected_missing": [],
+        "back_translation_en": "Section 2. Repair jobs waiting for parts, grouped by where items are picked up.",
+        "meaning_queries": [
+          {
+            "severity": "shift",
+            "reason": "The label changes from Table 2 to Section 2."
+          }
+        ]
+      },
+      "packet_version": "before"
+    },
+    {
+      "id": "doc-amend",
+      "set": "held-out",
+      "locale": "fr-RW",
+      "source": "We received 7 forms, including 2 copies. Five applications remain to review.",
+      "context": "Executive note. Avoid double-counting.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Nous avons reçu 7 formulaires, dont 2 copies. Cinq demandes restent à examiner.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Dont 2 copies” preserves the subset, and “Cinq demandes restent à examiner” states the remaining work directly.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "We received 7 forms, including 2 copies. Five requests are still to be reviewed.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Nous avons reçu 7 formulaires, dont 2 copies. Il reste cinq demandes à examiner.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Dont 2 copies” makes the copies part of the seven and the next sentence gives five applications remaining.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "We received 7 forms, including 2 copies. There are five requests left to review.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "doc-amend",
+      "set": "held-out",
+      "locale": "sw-TZ",
+      "source": "We received 7 forms, including 2 copies. Five applications remain to review.",
+      "context": "Executive note. Avoid double-counting.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Tulipokea fomu 7, zikiwemo nakala 2. Maombi matano bado yanahitaji kupitia hatua ya uhakiki.",
+        "scores": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 85.71428571428571,
+        "finding": "Meaning/idiom: “kupitia hatua ya uhakiki” suggests a defined verification stage beyond the source’s general review. The seven forms, two included copies and five remaining applications are clear.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "We received 7 forms, including 2 copies. Five applications still need to go through the verification step.",
+        "meaning_queries": [
+          {
+            "severity": "shift",
+            "reason": "The five applications are described as awaiting a specific verification step. The source says only that they remain to be reviewed."
+          }
+        ]
+      },
+      "after": {
+        "draft": "Tumepokea fomu 7, zikiwemo nakala 2. Maombi matano yamebaki kukaguliwa.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Zikiwemo nakala 2” makes the copies part of the seven and “yamebaki kukaguliwa” states that five applications remain for review.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "We have received 7 forms, including 2 copies. Five applications are left to be checked.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "doc-amend",
+      "set": "held-out",
+      "locale": "lg-UG",
+      "source": "We received 7 forms, including 2 copies. Five applications remain to review.",
+      "context": "Executive note. Avoid double-counting.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Twafuna foomu 7, nga ku zo 2 zaali kkopi. Okusaba kutaano kwe kusigadde okwetegereza.",
+        "scores": [
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 92.85714285714286,
+        "finding": "Idiom: “Okusaba kutaano” uses an abstract expression for five countable applications. The seven received forms, two included copies and five remaining applications are recoverable.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "We received 7 forms, 2 of which were copies. Five requests remain to be looked at.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Twafuna foomu 7, nga ku zo 2 zaali kopi. Ebiwandiiko by’okusaba bitaano bye bisigadde okwekenneenyezebwa.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Ebiwandiiko by’okusaba bitaano” identifies five application documents, and the first sentence counts the copies within the seven received forms.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "We received 7 forms, 2 of which were copies. Five written applications remain to be examined.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "doc-handover",
+      "set": "held-out",
+      "locale": "fr-RW",
+      "source": "Give the copy to the technician. Return the original to the customer.",
+      "context": "Handover instructions, distinct recipients.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Remettez la copie au technicien. Rendez l’original au client.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The copy goes to the technician and the original goes back to the customer.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Give the copy to the technician. Return the original to the customer.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Remettez la copie au technicien. Rendez l’original au client.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The copy goes to the technician and the original goes back to the customer.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Give the copy to the technician. Return the original to the customer.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "doc-handover",
+      "set": "held-out",
+      "locale": "sw-TZ",
+      "source": "Give the copy to the technician. Return the original to the customer.",
+      "context": "Handover instructions, distinct recipients.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Mpe fundi nakala. Mrudishie mteja hati halisi.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The two commands preserve the distinct recipients, and “hati halisi” identifies the original in context.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Give the technician the copy. Return the original document to the customer.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Mpe fundi nakala. Mrejeshee mteja hati ya awali.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The two commands preserve the distinct recipients, and “hati ya awali” identifies the original in context.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Give the technician the copy. Return the original document to the customer.",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "doc-handover",
+      "set": "held-out",
+      "locale": "lg-UG",
+      "source": "Give the copy to the technician. Return the original to the customer.",
+      "context": "Handover instructions, distinct recipients.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "Muwe omukugu mu kuddaabiriza kkopi. Muddize kasitoma ekiwandiiko ekyasooka.",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“Muwe” and “Muddize” give distinct handoff and return instructions with the correct recipients.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Give the repair technician the copy. Return the original document to the customer.",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "Wa omukugu mu kuddaabiriza kopi. Zzaayo ekiwandiiko ekyasooka eri kasitoma.",
+        "scores": [
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 92.85714285714286,
+        "finding": "Idiom: “Zzaayo … eri kasitoma” is understandable, though the return-to-recipient construction is less direct. The copy and original go to the correct people.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "Give the repair technician the copy. Return the original document to the customer.",
+        "meaning_queries": []
+      },
+      "packet_version": "before"
+    },
+    {
+      "id": "doc-table-alt",
+      "set": "held-out",
+      "locale": "fr-RW",
+      "source": "4 February 2027 | UGX 8,500 | 1.2 kg",
+      "context": "One row, three cells. Preserve precision and units.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "4 février 2027 | UGX 8,500 | 1.2 kg",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        "score": 92.85714285714286,
+        "finding": "Locale mechanics: “8,500” and “1.2 kg” retain English numeric separators in a French row. All three cells, values and precision are present.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "4 February 2027 | UGX 8,500 | 1.2 kg",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "4 février 2027 | UGX 8 500 | 1,2 kg",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "“8 500” and “1,2 kg” use French numeric separators while preserving all three cells and the stated precision.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "4 February 2027 | UGX 8 500 | 1,2 kg",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "doc-table-alt",
+      "set": "held-out",
+      "locale": "sw-TZ",
+      "source": "4 February 2027 | UGX 8,500 | 1.2 kg",
+      "context": "One row, three cells. Preserve precision and units.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "4 Februari 2027 | UGX 8,500 | 1.2 kg",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The localized date, UGX amount and one-decimal kilogram value are present in three cells.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "4 February 2027 | UGX 8,500 | 1.2 kg",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "4 Februari 2027 | UGX 8,500 | 1.2 kg",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The localized date, UGX amount and one-decimal kilogram value are present in three cells.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "4 February 2027 | UGX 8,500 | 1.2 kg",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    },
+    {
+      "id": "doc-table-alt",
+      "set": "held-out",
+      "locale": "lg-UG",
+      "source": "4 February 2027 | UGX 8,500 | 1.2 kg",
+      "context": "One row, three cells. Preserve precision and units.",
+      "status": "DRAFT",
+      "native_review": "NOT ASSESSED: native review",
+      "before": {
+        "draft": "4 Febwali 2027 | UGX 8,500 | 1.2 kg",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The date, UGX amount and one-decimal kilogram value are present in three cells.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "4 February 2027 | UGX 8,500 | 1.2 kg",
+        "meaning_queries": []
+      },
+      "after": {
+        "draft": "4 Febwali 2027 | UGX 8,500 | 1.2 kg",
+        "scores": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "score": 100,
+        "finding": "The date, UGX amount and one-decimal kilogram value are present in three cells.",
+        "specific_question": "",
+        "protected_missing": [],
+        "back_translation_en": "4 February 2027 | UGX 8,500 | 1.2 kg",
+        "meaning_queries": []
+      },
+      "packet_version": "after"
+    }
+  ]
+}

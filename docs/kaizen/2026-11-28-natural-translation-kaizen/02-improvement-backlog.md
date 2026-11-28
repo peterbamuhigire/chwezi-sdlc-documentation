@@ -1,0 +1,7 @@
+# Localisation improvement decisions
+
+| Priority and observed problem | Smallest change and proof | Counter-metric and reversal |
+|---|---|---|
+| P0. In doc-opening an unverified title would change the addressee. The earlier phase handoff could lose the market, status and exact source revision. | Add locale and signature conditions to phase 02's waterfall/07-attribute-mapping SKILL.md and logic.prompt. Trace an unnamed committee through the requirement, test and manual. | English path stays the default. Revert the phase 02 hunk if it creates English-only work. |
+| P1. A close or repair term may look grammatical while changing the obligation or destination. | Require source facts, withheld text, target-only reading and a signed version in 05-testing-documentation/02-test-plan and 08-end-user-documentation/01-user-manual. Put examples in the latter's references/localised-manual.md. Compare doc-close, doc-terms, doc-table and doc-steps. | Record changes in meaning, held-out scores and route tokens. Retain earlier individual drafts for material regressions. Revert the named product commit if the process degrades traceability. |
+| P2. Committee titles, signs of respect and sector-specific repair terms need local judgement. | Hand off the exact affected item and both readings to a reviewer qualified for the market. | Defer vocabulary and approval until signed. Re-open if the source revision or displayed label changes. |
