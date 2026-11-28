@@ -1,14 +1,10 @@
 # Chwezi SDLC Documentation
 
-Use this engine to turn a project decision into a requirement, a test and a record of what happened. Its 160 skills cover the software lifecycle from the product brief to deployment and audit. A Python kernel checks project documents at phase gates and builds a styled DOCX.
+Trace project decisions through requirements, tests and audit records. The Python kernel checks phase gates and builds a styled DOCX.
 
-For a conventional project, start with [project setup](#start-here) or [find the document you need](#find-the-right-skill).
-For an AI feature or an AI-assisted change, follow the [worked cases](#worked-ai-and-software-cases).
-Each case links the requirement to its evidence and decision. Missing approvals or measurements remain open.
+Start with [project setup](#start-here), the [document finder](#find-the-right-skill) or the [worked AI cases](#worked-ai-and-software-cases). Each case links requirements, evidence and decisions, with missing approvals or measurements left open.
 
-Use the [delivery specialist guide](docs/delivery-specialists.md) to assign engineering and verification responsibilities.
-Use the [editorial specialist guide](docs/editorial-specialists.md) to choose a reviewer for the audience and publication stage.
-For a delivery study across machines, the [test report](05-testing-documentation/03-test-report/SKILL.md) records runner revisions, exposure and observed limits.
+Assign [delivery and verification](docs/delivery-specialists.md) and [editorial review](docs/editorial-specialists.md). For cross-machine studies, record runner revisions, exposure and limits in the [test report](05-testing-documentation/03-test-report/SKILL.md). The [translation trials](docs/kaizen/2026-11-28-natural-translation-kaizen/05-final-report.md) trace source facts and version approval for Rwanda French, Tanzanian Kiswahili and central Uganda Luganda.
 
 ## At a glance
 
@@ -17,7 +13,7 @@ For a delivery study across machines, the [test report](05-testing-documentation
 - **A validation kernel**, `python3 -m engine`, runs deterministic gates for phases 01 to 09 and a hybrid gate.
 - **Resumable execution guidance**, added 2026-11-15, gives Claude and Codex runners a bounded contract for task IDs, dependencies, scoped writes, acceptance evidence, recovery and concise handoffs. It does not change either runtime's model policy.
 - **Validation.** The [validation guide](#validation) lists the skill, project and test checks. Dated suite results describe the revision and environment on which they ran.
-- **Routing proxy:** 73 of 73 fixtures rank the expected skill in the top three, and 65 of 73 rank it first (re-run 2026-11-06). The proxy is lexical, not live routing.
+- **Routing proxy:** 75/75 lexical fixtures rank in the top three, 67 first (29 November 2026).
 - **Latest published score:** 55.68 out of 100 after pass 2 on 2026-10-31. It is a reviewer judgement, not a customer outcome.
 
 ## Start here
