@@ -1,9 +1,9 @@
 {
   "test_case_id": "TC-001",
   "status": "passed",
-  "observed": "In the generated HTML the overall counts are 9/15 and 15/30. Both periods retain the missing-outcome measure.",
+  "observed": "The regenerated report shows 9/15 and 15/30 known resolutions. The action names Birch for two missing later outcomes and Atlas for one missing earlier outcome.",
   "source_repository": "chwezi-dev-engine",
   "source_file": "examples/repair-queue/operator-report.html",
-  "source_git_blob": "abfadd9b58125b793e62696322e05bdeca931e0e",
+  "source_git_blob": "05e739c28dacc8287293fbb886ec28390d7b5132",
   "command": "python examples/repair-queue/analysis.py --output operator-report.html"
 }
