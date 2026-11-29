@@ -15,13 +15,21 @@ python -X utf8 scripts/source_ingestion_guardrail.py
 python -X utf8 scripts/routing_smoke_test.py --min-rank1 83 --lint-fixtures --min-covered 8
 python -X utf8 scripts/validate_plugin_packages.py
 python -X utf8 scripts/check_portable_paths.py
+python -X utf8 scripts/validate_source_register.py --today 2026-11-29 docs/kaizen/2026-11-29-practical-algorithm-engineering/standards-source-register.md
 ```
 
-- Harness exit 0. [All samples, limits and observed peaks](cancellation-observed.json).
+- Harness exit 0. A second run of the same tracked script finished in 10.512
+  seconds with all six budget cells still passing. [First-run samples,
+  limits and observed peaks](cancellation-observed.json).
+- A negative-control import replaced indexed answers with all `True` and
+  trapped the first call to the timer. The empty-snapshot case raised
+  `Wrong membership for ()` without reaching timing.
 - Traceability validator exit 0. All 3 requirements link to goal, design
   and test. Two oracles are executable and passed. One requirement has open
   owner decisions and no execution.
-- Engine contract and skill validator exit 0. Source-ingestion guard exit 0
+- Engine contract and skill validator exit 0. Wave one created a report-only
+  test-plan skill size warning, removed in wave two. Seven inherited warnings
+  remain. Source-ingestion guard exit 0
   with zero findings. Routing exit 0, 75/75 in the top three, 67/75 first,
   23 owned negatives pass and 3 cross-engine negatives unassessed. The
   metadata proxy cannot substitute for an executed task.
@@ -29,6 +37,7 @@ python -X utf8 scripts/check_portable_paths.py
   1,392 package entries against a 5,000 ceiling at this check.
 - Portable path check exit 1, six pre-existing paths or ceiling findings.
   The README length limit also exits 1 for the same 25 long lines as baseline.
+- The new source register passed its three dated checks with zero findings.
 
 | Snapshot entries and shape | Index build min / median / max (ms) | Index query min / median / max (ms) | Scan query min / median / max (ms) | Indexed peak build / query (bytes) |
 |---|---:|---:|---:|---:|

@@ -104,6 +104,7 @@ Describe the task in plain words and the router (`AGENTS.md`) picks the skill. T
 | Write an OpenAPI contract with authentication, schemas and an error model | `03-api-specification` | `03-design-documentation` |
 | Design entities, constraints, indexes and migrations | `04-database-design` | `03-design-documentation` |
 | Define test levels, environments, risk coverage and exit criteria | `01-test-strategy` | `05-testing-documentation` |
+| Specify a lookup performance budget and trace the release decision | [Test plan and worked case](docs/kaizen/2026-11-29-practical-algorithm-engineering/02-trial-design.md) | `02` → `03` → `05` → `06` |
 | Write production deployment steps with verification and rollback | `01-deployment-guide` | `06-deployment-operations` |
 
 - Games have their own skills, for example `19-game-software-requirements-specification` and `15-game-product-and-production-brief`. In the routing proxy, the bare phrase "software requirements specification" still ranks the game skill first, so name the project type.
@@ -331,6 +332,7 @@ The [November 28 scorecard](docs/kaizen/2026-11-28-four-engine-book-kaizen/01-ba
 
 These findings matter when you use the engine.
 
+- The [cancellation lookup trial](docs/kaizen/2026-11-29-practical-algorithm-engineering/06-next-cycle.md) leaves kiosk timing, stale-snapshot recovery and the volunteer journey open.
 - A project with no `_registry/source-reconciliation.yaml` still passes the Phase 02 source check. Source-conflict blocking applies only to projects that keep the register.
 - Gate clause labels still cite IEEE Std 830-1998 (163 live lines), the 2011 edition of ISO/IEC/IEEE 42010 (13 lines) and the 2013 edition of ISO/IEC/IEEE 29119-3 (11 lines). Their issuers list these as superseded or withdrawn.
 - The router keeps the 1998 standard only as an SRS layout reference. `scripts/check_standards_currency.py` stops these counts rising, but it does not remap clauses.
