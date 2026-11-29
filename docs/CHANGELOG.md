@@ -1,5 +1,10 @@
 # 29 November 2026 — native mobile engineering
 
+## 29 November 2026 — data science and production ML
+
+Made model-specific storage and error budgets conditional on the selected method. The optional passing-observation check verifies the local receipt and unresolved requirements.
+
+
 The Phase 05 executable test-plan instructions use the project document tree and trace the approved requirement to separate mobile runtime observations. [Cycle record](kaizen/2026-11-29-native-mobile-engineering/00-scope.md).
 
 # Delivery specialist responsibilities

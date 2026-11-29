@@ -121,11 +121,11 @@ Each stage to the next requires:
 
 - Eval harness green on the golden set for the bake duration.
 - Red-team smoke green; zero CRITICAL or HIGH open.
-- Hallucination SLO met for the bake duration.
+- Meet the error budget for the action throughout the bake. For generated answers measure unsupported assertions. For classification measure false alerts, misses and manual review load.
 - Cost-per-call within ceiling.
 - Customer success sign-off (qualitative feedback from current stage).
 
-For queue triage, require the action, eligible count, missing labels, review capacity, false alerts and losses by site in the promotion record. Name the known-good data snapshot, preprocessing, model and threshold. Show that an unavailable model leads to the agreed manual or rule path and that a rollback followed by a replay gives the expected queue state. A passing document validator leaves a failed or unexecuted trial open.
+For queue triage, require the action, eligible count, missing labels, review capacity, false alerts and losses by site in the promotion record. Name the known-good data snapshot, preprocessing, model and threshold. Show that an unavailable model leads to the agreed manual or rule path and that a rollback followed by a replay gives the expected queue state. Where a passing test is asserted, use `python scripts/validate_traceability_evidence.py report.json --observations receipts.json` to check its recorded observation. A receipt maps a test ID to a relative JSON file and its SHA-256. The observation names the same test_case_id, status and observed result. A passing document validator leaves a failed or unexecuted trial open.
 
 ### Step 3: Auto-rollback triggers
 

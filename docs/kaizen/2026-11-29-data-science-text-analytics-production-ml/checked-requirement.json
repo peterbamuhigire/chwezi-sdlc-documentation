@@ -1,0 +1,19 @@
+{
+  "requirements": [
+    {
+      "requirement_id": "FR-001",
+      "business_goal_ids": [
+        "BG-001"
+      ],
+      "design_ids": [
+        "ADR-001"
+      ],
+      "test_case_ids": [
+        "TC-001"
+      ],
+      "oracle_status": "executable",
+      "open_owner_decisions": [],
+      "execution_status": "passed"
+    }
+  ]
+}

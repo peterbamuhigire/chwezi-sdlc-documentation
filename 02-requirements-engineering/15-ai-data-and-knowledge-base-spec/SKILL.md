@@ -102,7 +102,7 @@ For each source state whether it is shared across tenants (e.g. a public-documen
 
 ### Step 3: Ingestion pipeline
 
-For each source: ingestion mode (push / pull / event), schedule, transformation, chunking strategy (size, overlap), embedding model, vector store, index segmentation rule (per-tenant index, namespace, metadata filter).
+For each source, record how changes arrive, their schedule, transformation and tenant isolation. For a passage index, document segmentation. When using vector retrieval, also identify chunk size and overlap, the embedding model, vector store and tenant partition.
 
 For a ticket queue, specify what the operator can change on the next shift, the population at the cutoff and who may supply a subsequent label or correction. Give effective time and first-observed time different fields. Keep held-out sites, later revisions and labels outside the scoring input. For a manual lookup, record which published revision and passage were valid on the question date. Select chunking, embeddings and vector storage only if the chosen retrieval method uses them. A lexical lookup can ship a dated passage index.
 

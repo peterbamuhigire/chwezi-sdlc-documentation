@@ -2,6 +2,8 @@
 
 Trace project decisions through requirements, tests and audit records. The Python kernel checks phase gates and builds a styled DOCX.
 
+For a ticket queue with late outcomes, follow the [release decision and trace](docs/kaizen/2026-11-29-data-science-text-analytics-production-ml/queue-release.md) from operator requirement through a recorded result and the outstanding user test.
+
 For a phone app that must recover a reservation after a lost reply, start with the [test plan](05-testing-documentation/02-test-plan/SKILL.md) and see how the [mobile acceptance cases](docs/kaizen/2026-11-29-native-mobile-engineering/02-trial-design.md) link the user requirement, architecture decision and observable outcome.
 
 Start with [project setup](#start-here), the [document finder](#find-the-right-skill) or the [worked AI cases](#worked-ai-and-software-cases). Each case links requirements, evidence and decisions, with missing approvals or measurements left open.

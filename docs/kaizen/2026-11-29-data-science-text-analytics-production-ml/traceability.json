@@ -1,0 +1,36 @@
+{
+  "requirements": [
+    {
+      "requirement_id": "FR-001",
+      "business_goal_ids": [
+        "BG-001"
+      ],
+      "design_ids": [
+        "ADR-001"
+      ],
+      "test_case_ids": [
+        "TC-001"
+      ],
+      "oracle_status": "executable",
+      "open_owner_decisions": [],
+      "execution_status": "passed"
+    },
+    {
+      "requirement_id": "FR-002",
+      "business_goal_ids": [
+        "BG-001"
+      ],
+      "design_ids": [
+        "ADR-001"
+      ],
+      "test_case_ids": [
+        "TC-002"
+      ],
+      "oracle_status": "partial",
+      "open_owner_decisions": [
+        "Repair supervisors must complete the shift task on representative devices."
+      ],
+      "execution_status": "not_run"
+    }
+  ]
+}
