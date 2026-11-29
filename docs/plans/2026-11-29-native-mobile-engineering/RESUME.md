@@ -8,3 +8,7 @@ Base `16e68daa4237fbbbeef5977f21b0e7b09823a5a8`. The test-plan skill, its execut
 4. Run clean release and routing checks, update the normal entry point and findings, publish only this cycle and confirm the remote SHA.
 
 The original paper trail and current results belong in the [cycle evidence](../../kaizen/2026-11-29-native-mobile-engineering/00-scope.md). The release owner is the repository maintainer. Independent field usability, physical device performance and store readiness need separate evidence.
+
+## Completion record
+
+Both Kaizen waves are recorded in the [experiment log](../../kaizen/2026-11-29-native-mobile-engineering/03-experiment-log.md). The [final report](../../kaizen/2026-11-29-native-mobile-engineering/05-final-report.md) links validation and owned follow-up.
