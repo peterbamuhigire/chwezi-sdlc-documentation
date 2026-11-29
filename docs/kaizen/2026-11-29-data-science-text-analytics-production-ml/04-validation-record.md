@@ -69,3 +69,7 @@ Portable-path findings in existing auto-agents files and the destructive-hook fi
 The focused Community suite passed 25/25. An independent browser test reproduced all four corrected actions and rate displays at 320 CSS pixels, desktop width and 200% equivalent. The action remained visible without horizontal overflow. Some long site names wrap within words at 320 pixels. Exact counts remain in the accessible table. A representative supervisor and assistive-technology session remain unassessed.
 
 For the default 5,058-byte report, the first 320-pixel Chrome run recorded DOMContentLoaded at 4,896 ms. A repeat across 320, 360 and 1,280 CSS pixels (five new pages per width) measured 14.2–146.9 ms, with the full action in view on all 15. The one-second local budget was exceeded on the initial observation. These timings exclude browser process startup and do not establish production network performance.
+
+## Concurrent main integration
+
+The separate algorithm cycle reached main at `a4311b3b2b42eaadcf6d693c4961000078f3958e`. This cycle integrated it at `60eeb45f4f844cf926964b9209947805f03b8084`. Both README entries and both owners’ task records survived. The algorithm and repair queue traces each passed the normal validator on the integrated checkout. The combined AGENTS.md and README.md measured 20,078 tokens with o200k_base, above the 8,000-token startup target.
