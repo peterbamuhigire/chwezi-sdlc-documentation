@@ -40,3 +40,7 @@ Baseline `16e68daa4237fbbbeef5977f21b0e7b09823a5a8`. Candidate source revisions 
 | validate_source_register · `python -B -X utf8 scripts/validate_source_register.py` | 0 / 9.9s | 0 / 1.56s | 0 finding(s) |
 
 The portable-path warnings, four sync-ID tests and Windows destructive-hook fixture failures were already present in the original tree. The source guard, ordinary routing and kernel coverage are independent of those failures. The isolated example DOCX exercises the assembly path with synthetic content.
+
+## Hosted Linux comparison
+
+The workflow on the original and first integrated mobile commits had the identical kernel result, 534 passed, five skipped and one inherited portability-test failure. Both named the same four existing machine-specific references in the managed unattended runner and the same historical ceiling. The independent source-ingestion guard passed on both main revisions. The four additional local Python failures concern Windows sync-ID extraction. [Original hosted kernel](https://github.com/peterbamuhigire/chwezi-sdlc-documentation/actions/runs/46178080319), [mobile hosted kernel](https://github.com/peterbamuhigire/chwezi-sdlc-documentation/actions/runs/46229906389) and [mobile source guard](https://github.com/peterbamuhigire/chwezi-sdlc-documentation/actions/runs/46229906346).
