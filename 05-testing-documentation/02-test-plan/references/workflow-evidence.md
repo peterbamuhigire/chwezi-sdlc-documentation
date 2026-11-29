@@ -5,8 +5,10 @@ budget or a caller guarantee. The [worked cancellation lookup](../../../docs/kai
 shows a build and query comparison with an open device check.
 
 1. Link the budget and guarantee to the requirement, decision, oracle-first
-   case and release decision. Establish output identity on the same fixtures
-   before interpreting timing. An output discrepancy blocks release.
+   case and release decision. Verify each option against the same acceptance
+   oracle on the same fixtures before interpreting timing. Where the contract
+   allows multiple valid witnesses, verify each witness on its merits. A
+   contract violation blocks release.
 2. Record build and query time and memory separately where they drive the
    choice. If a design or release decision depends on the user-path budget, compare
    the options through the complete request on the same workload. Include setup, I/O,
