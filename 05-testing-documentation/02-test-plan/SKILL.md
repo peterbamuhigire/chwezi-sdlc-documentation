@@ -146,7 +146,7 @@ Read `SRS_Draft.md` and `Test_Strategy.md` from `projects/<ProjectName>/<phase>/
 
 ### Step 2: Extract Testable Requirements
 
-Parse SRS Section 3.2 and extract every "shall" statement as a testable requirement. Assign each requirement a unique identifier (e.g., REQ-FUNC-001). Log the total count of extracted requirements.
+Parse SRS Section 3.2 and extract every "shall" statement as a testable requirement. Keep approved requirement IDs. For an unnumbered statement, assign a collision-free local ID and cite its source section. Log the total count of extracted requirements.
 
 ### Step 3: Map Acceptance Criteria
 
@@ -156,11 +156,17 @@ If `acceptance_criteria.md` exists, map each acceptance criterion to its corresp
 
 Document the selected test design techniques (equivalence partitioning, boundary values, state machine testing, decision tables, use case testing) and cite the applicable 29119-3 clause (§7.3.3). Each technique shall reference the requirements it exercises. Where three or more parameters interact (configuration, permission, device, locale or currency matrices), add pairwise combinatorial design with a coverage statement per [references/pairwise-combinatorial-test-design.md](references/pairwise-combinatorial-test-design.md).
 
-Establish the test case format using the nine normative 29119-3 fields: TC-ID, Objective/Purpose, Priority, Traceability to requirement ID, Preconditions, Test Input, Expected Result (with deterministic pass/fail), Actual Result (filled at execution), and Test Result (Pass/Incident). Include Steps (numbered actions) beneath the structured fields.
+Establish the test case format using the nine normative 29119-3 fields: TC-ID, Objective/Purpose, Priority, Traceability to requirement ID, Preconditions, Test Input, Expected Result (with deterministic pass/fail), Actual Result (filled at execution), and Test Result (Pass/Incident). Include Steps (numbered actions) beneath the structured fields. For a user-facing state transition, add state, first information the user must see, primary action (or reason no action is appropriate), and observed focus/reading order to the case. Test each material state separately from the same task brief. Attach the actual rendered screen and observation at execution.
 
 ### Step 5: Generate Functional Test Cases
 
 For each functional requirement extracted in Step 2, generate one or more test cases. Each test case shall define preconditions, sequential steps, and a deterministic expected result. Group test cases by SRS feature (Section 3.2.x subsections). When the SRS carries FR-DOCNUM items, instantiate TC-DOCNUM-001 to TC-DOCNUM-020 from the document numbering standard with project data; at minimum contiguity under concurrency, rollback burns no number, replay returns the same number, void keeps its number, draft delete leaves no gap and history untouched after migration.
+
+For a native app that sends a consequential request, add a case where the service completes it but the app loses the acknowledgement. Reopen the same user journey after replacing the process. Pair the visible outcome with an independent count and identity check at the service. Write separate test rows for each supported platform and distinguish simulator, emulator and physical device evidence.
+
+For each affected phone journey, carry the [design review criteria](../../03-design-documentation/README.md#design-bible-review) into acceptance. Assign an observer to give a representative first-time or returning user a concrete task. Specify the shortest intended path, primary action, device, assistive settings and time budget. Record completion, steps, assistance, errors and elapsed time. If no participant is available, leave that observation open and name the follow-up owner.
+
+Keep a same-process view recreation as a control. In a separate case, deliver the earlier search or write response after a different item becomes current. State which item the user must see and which service record must exist. A passing count alone can conceal a wrong-item receipt. Preserve approved requirement IDs when linking tests. See the [mobile trial and decision record](../../docs/kaizen/2026-11-29-native-mobile-engineering/02-trial-design.md).
 
 ### Step 6: Generate Non-Functional Test Cases
 
