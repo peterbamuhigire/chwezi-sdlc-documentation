@@ -25,3 +25,9 @@ See [runtime and source checks](runtime-and-sources.md) for the fitted model, th
 The test lead assembled the release brief with the normal Pandoc pipeline and rendered its DOCX through LibreOffice. The first draft occupied three A4 pages with the decision on page two. The revised brief uses one A4 page, keeps both trace IDs in view and puts the staffed decision directly below the title. Visual inspection checked the whole page. A DOCX text check independently found FR-001, FR-002 and TC-002. The generated binary was a local validation artifact.
 
 To reproduce, place a copy of queue-release.md in a temporary sections directory, run `bash scripts/build-doc.sh <sections-directory> QueueDecision` and render the resulting DOCX. The requirement and receipt remain separate inputs to the trace validator.
+
+## Independent transfer after both readings
+
+Revision `6e4ade1e61209a3de54d169138ee6ca915080284`. The narrow trace and a newly verified local observation each exited 0. The full trace and a fresh open-owner observation each exited 1. A digest-valid receipt from the wrong producer passed the structural check. Independent reconciliation caught its incorrect denominator and held release. The genuine source had 7 resolved of 13 known, 15 eligible and 2 missing at a single site. The action was visible at 320 CSS pixels but failed to identify that site and rounded the chart to 54%. The original presentation case was partial.
+
+The local independent review preserved the original failures, tested commands and input identities. Its SHA-256 is `551a6fe39eb52cd6fe8db35be8902f0245d924169e608cdc1f731d3220ceef8a`. The [validation record](04-validation-record.md) includes the clean-checkout rerun.

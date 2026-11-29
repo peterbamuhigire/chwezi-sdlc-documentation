@@ -10,7 +10,7 @@ Final revisions: 62778a732da52903aeeac6f13345d4f23392383a.
 
 Verified revisions: 62778a732da52903aeeac6f13345d4f23392383a.
 
-Repeat revisions: 62778a732da52903aeeac6f13345d4f23392383a, 6e4ade1e61209a3de54d169138ee6ca915080284.
+Repeat revisions: 1aac16bd732f907e010496f3aa0f7afbc7b8351e, 62778a732da52903aeeac6f13345d4f23392383a.
 
 | Check and command | Baseline | First candidate | Retained suite | Cost handoff rerun | Targeted recheck | Isolated repeat | Observation |
 |---|---:|---:|---:|---:|---:|---:|---|
@@ -29,9 +29,9 @@ Repeat revisions: 62778a732da52903aeeac6f13345d4f23392383a, 6e4ade1e61209a3de54d
 | observed-blocked · `python scripts/validate_traceability_evidence.py docs/kaizen/2026-11-29-data-science-text-analytics-production-ml/traceability.json --observations docs/kaizen/2026-11-29-data-science-text-analytics-production-ml/receipts.json` | — | 1 / 3.5s | — | — | — | — |  Expected rejection 1. |
 | observed-positive · `python scripts/validate_traceability_evidence.py docs/kaizen/2026-11-29-data-science-text-analytics-production-ml/checked-requirement.json --observations docs/kaizen/2026-11-29-data-science-text-analytics-production-ml/receipts.json` | — | 0 / 4.73s | — | — | — | — |  |
 | paired-cross-refs · `python scripts/check_cross_engine_refs.py --dev-engine-root '<trial-output>/chwezi-dev-engine'` | 0 / 14.61s | 0 / 25.41s | — | — | — | — | 0 finding(s) |
-| post-study-open-release · `python scripts/validate_traceability_evidence.py docs/kaizen/2026-11-29-data-science-text-analytics-production-ml/traceability.json --observations docs/kaizen/2026-11-29-data-science-text-analytics-production-ml/receipts.json` | — | — | — | — | — | 1 / 0.69s |  Expected rejection 1. |
-| post-study-receipt · `python scripts/validate_traceability_evidence.py docs/kaizen/2026-11-29-data-science-text-analytics-production-ml/checked-requirement.json --observations docs/kaizen/2026-11-29-data-science-text-analytics-production-ml/receipts.json` | — | — | — | — | — | 0 / 0.85s |  |
-| post-study-unit · `python -m pytest tests/test_recorded_observations.py -o addopts= -q` | — | — | — | — | — | 0 / 2.78s | 1 passed |
+| post-study-open-release · `python scripts/validate_traceability_evidence.py docs/kaizen/2026-11-29-data-science-text-analytics-production-ml/traceability.json --observations docs/kaizen/2026-11-29-data-science-text-analytics-production-ml/receipts.json` | — | — | — | — | — | 1 / 0.91s |  Expected rejection 1. |
+| post-study-receipt · `python scripts/validate_traceability_evidence.py docs/kaizen/2026-11-29-data-science-text-analytics-production-ml/checked-requirement.json --observations docs/kaizen/2026-11-29-data-science-text-analytics-production-ml/receipts.json` | — | — | — | — | — | 0 / 1.01s |  |
+| post-study-unit · `python -m pytest tests/test_recorded_observations.py -o addopts= -q` | — | — | — | — | — | 0 / 3.59s | 1 passed |
 | pytest · `python -B -X utf8 -m pytest --cov=engine --cov-fail-under=90 -q` | 1 / 393s | 1 / 643.48s | — | — | — | — | coverage 96.41% |
 | requirements · `python -B -X utf8 scripts/validate_requirements_decision.py engine/tests/fixtures/requirements_decision/reuse.json` | 0 / 0.95s | 0 / 1.07s | — | — | — | — |  |
 | root-tests · `python -B -m pytest tests -o addopts= -q` | 0 / 116.22s | 0 / 124.78s | — | — | — | — | 48 passed, 8 subtests passed |

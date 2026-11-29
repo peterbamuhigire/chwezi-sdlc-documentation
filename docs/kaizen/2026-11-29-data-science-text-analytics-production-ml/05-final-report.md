@@ -11,3 +11,5 @@ Baseline 7ea388cb5dd44bc38d3d8085825069972ee6a670. See the [original → first w
 Ten unique supplied Markdown works were read in two sequential local passes, covering 6,753,906 bytes and 483 interpreted ranges per pass. Original sections, reading notes and book files remained outside Git. Technical claims were checked against the synthetic trials and current documentation. Visual-only material unavailable in the supplied conversions remains unassessed.
 
 The owning maintainer will reassess on 13 December 2026 or sooner after a material change. See [open findings and triggers](06-next-cycle.md). No live rollout or customer data was used.
+
+A fresh digest-valid receipt attributed to the wrong producer passed the structural gate. Independent comparison with the generated report caught the false denominator and preserved the release hold.
