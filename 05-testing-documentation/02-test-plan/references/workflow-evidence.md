@@ -8,8 +8,8 @@ shows a build and query comparison with an open device check.
    case and release decision. Establish output identity on the same fixtures
    before interpreting timing. An output discrepancy blocks release.
 2. Record build and query time and memory separately where they drive the
-   choice. If the choice could change a user-path budget, compare the options
-   through the complete request on the same workload. Include setup, I/O,
+   choice. If a design or release decision depends on the user-path budget, compare
+   the options through the complete request on the same workload. Include setup, I/O,
    output consumption and recovery where material. Identify scope, units,
    build revision, workload, measurement method and result locator. Leave an
    unavailable full-path result unassessed. One phase cannot clear a whole
