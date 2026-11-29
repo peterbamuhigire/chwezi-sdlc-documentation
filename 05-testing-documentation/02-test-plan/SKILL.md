@@ -164,6 +164,8 @@ For each functional requirement extracted in Step 2, generate one or more test c
 
 For a native app that sends a consequential request, add a case where the service completes it but the app loses the acknowledgement. Reopen the same user journey after replacing the process. Pair the visible outcome with an independent count and identity check at the service. Write separate test rows for each supported platform and distinguish simulator, emulator and physical device evidence.
 
+For each affected phone journey, carry the [design review criteria](../../03-design-documentation/README.md#design-bible-review) into acceptance. Assign an observer to give a representative first-time or returning user a concrete task. Specify the shortest intended path, primary action, device, assistive settings and time budget. Record completion, steps, assistance, errors and elapsed time. If no participant is available, leave that observation open and name the follow-up owner.
+
 Keep a same-process view recreation as a control. In a separate case, deliver the earlier search or write response after a different item becomes current. State which item the user must see and which service record must exist. A passing count alone can conceal a wrong-item receipt. Preserve approved requirement IDs when linking tests. See the [mobile trial and decision record](../../docs/kaizen/2026-11-29-native-mobile-engineering/02-trial-design.md).
 
 ### Step 6: Generate Non-Functional Test Cases
