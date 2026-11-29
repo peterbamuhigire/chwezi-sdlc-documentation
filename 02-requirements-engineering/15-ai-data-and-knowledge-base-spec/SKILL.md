@@ -104,6 +104,8 @@ For each source state whether it is shared across tenants (e.g. a public-documen
 
 For each source: ingestion mode (push / pull / event), schedule, transformation, chunking strategy (size, overlap), embedding model, vector store, index segmentation rule (per-tenant index, namespace, metadata filter).
 
+For a ticket queue, specify what the operator can change on the next shift, the population at the cutoff and who may supply a subsequent label or correction. Give effective time and first-observed time different fields. Keep held-out sites, later revisions and labels outside the scoring input. For a manual lookup, record which published revision and passage were valid on the question date. Select chunking, embeddings and vector storage only if the chosen retrieval method uses them. A lexical lookup can ship a dated passage index.
+
 ### Step 4: SLA and freshness
 
 | Source | Ingestion SLA | Freshness | Stale-data behaviour |

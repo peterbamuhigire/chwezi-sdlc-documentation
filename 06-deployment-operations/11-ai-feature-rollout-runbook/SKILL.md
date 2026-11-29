@@ -125,6 +125,8 @@ Each stage to the next requires:
 - Cost-per-call within ceiling.
 - Customer success sign-off (qualitative feedback from current stage).
 
+For queue triage, require the action, eligible count, missing labels, review capacity, false alerts and losses by site in the promotion record. Name the known-good data snapshot, preprocessing, model and threshold. Show that an unavailable model leads to the agreed manual or rule path and that a rollback followed by a replay gives the expected queue state. A passing document validator leaves a failed or unexecuted trial open.
+
 ### Step 3: Auto-rollback triggers
 
 Wire concrete triggers to the gateway / feature-flag system:
