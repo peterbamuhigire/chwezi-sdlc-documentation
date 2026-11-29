@@ -156,7 +156,7 @@ If `acceptance_criteria.md` exists, map each acceptance criterion to its corresp
 
 Document the selected test design techniques (equivalence partitioning, boundary values, state machine testing, decision tables, use case testing) and cite the applicable 29119-3 clause (§7.3.3). Each technique shall reference the requirements it exercises. Where three or more parameters interact (configuration, permission, device, locale or currency matrices), add pairwise combinatorial design with a coverage statement per [references/pairwise-combinatorial-test-design.md](references/pairwise-combinatorial-test-design.md).
 
-Establish the test case format using the nine normative 29119-3 fields: TC-ID, Objective/Purpose, Priority, Traceability to requirement ID, Preconditions, Test Input, Expected Result (with deterministic pass/fail), Actual Result (filled at execution), and Test Result (Pass/Incident). Include Steps (numbered actions) beneath the structured fields.
+Establish the test case format using the nine normative 29119-3 fields: TC-ID, Objective/Purpose, Priority, Traceability to requirement ID, Preconditions, Test Input, Expected Result (with deterministic pass/fail), Actual Result (filled at execution), and Test Result (Pass/Incident). Include Steps (numbered actions) beneath the structured fields. For a user-facing state transition, add state, first information the user must see, primary action (or reason no action is appropriate), and observed focus/reading order to the case. Test each material state separately from the same task brief. Attach the actual rendered screen and observation at execution.
 
 ### Step 5: Generate Functional Test Cases
 

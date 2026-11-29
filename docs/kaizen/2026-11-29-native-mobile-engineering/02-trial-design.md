@@ -4,6 +4,13 @@
 
 REQ-LEND-04 is the trial’s approved requirement. A borrower can find an available tool, reserve it for collection and retrieve the original reference after a lost confirmation. Search leads to item details, the Reserve action and a receipt. The tool name and availability are prominent before reservation. During uncertainty, show the pending intent and a recovery action; show a reference only when it identifies the committed reservation. Focus moves to meaningful status and recovery remains reachable at large text sizes. Separate system Back and assistive navigation trials use each native platform.
 
+| Screen state | First information | Primary action or completion | What the observer records |
+|---|---|---|---|
+| Available tool | Tool name and availability | Reserve for collection | The borrower identifies the intended tool before submitting. |
+| Uncertain result | The request is pending for that tool | Check reservation | The borrower can find recovery without submitting a second request. |
+| Recoverable lookup error | The lookup failed and the reservation may still exist | Retry lookup | The error receives focus and the retry remains reachable. |
+| Confirmed | Original tool and reservation reference | Completion; Back returns to the catalogue | The borrower can read the reference at the chosen text size and navigate back. |
+
 ## ADR-01 — keep confirmation tied to the service record
 
 Persist the attempt before transmission. After lost acknowledgement, reconcile or retry with the same identity. An unkeyed retry can create another loan. A UI-only cache can confirm an uncommitted loan. Keep native interaction in each host. Compare domain rules with the same neutral test vectors before accepting a shared binary. The trial service is a local double. Promoting the design to production additionally requires an authorized backend’s retention, authentication and uniqueness contract.
