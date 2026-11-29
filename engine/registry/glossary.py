@@ -56,7 +56,8 @@ class GlossaryRegistry:
              "source": e.source, "first_introduced_in": e.first_introduced_in}
             for e in self._entries.values()
         ]
-        _yaml.dump({"terms": items}, path.open("w", encoding="utf-8"))
+        with path.open("w", encoding="utf-8") as stream:
+            _yaml.dump({"terms": items}, stream)
 
     def __len__(self) -> int:
         return len(self._entries)

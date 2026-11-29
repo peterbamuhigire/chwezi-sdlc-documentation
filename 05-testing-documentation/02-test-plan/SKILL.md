@@ -65,6 +65,8 @@ If files, execution, network, rendering, environment access, fonts, or current e
 | Evidence conflicts across sources | Preserve both claims, identify the controlling owner, and request a recorded decision. | Silent selection of a convenient but wrong source. |
 | A check cannot run in the available environment | Keep its oracle and mark it `not assessed`; require later execution evidence. | False assurance from capability limits. |
 
+For a high-level design, turn its decisive assumption into a case with the same units, interval, population and build. Include the smallest counterexample that would invalidate the chosen design, the expected state visible to the caller after recovery, and the owner who must reconsider the decision on failure. Record predicted values separately from observed results.
+
 ## Workflow
 
 1. Confirm the named deliverable, consumer, scope, environment, authority, and neighbouring-skill boundary.

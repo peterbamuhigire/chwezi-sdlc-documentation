@@ -1,10 +1,10 @@
 ## Objective
 
-Produce the AI Architecture Specification: AI plane, model gateway, vector store, prompt registry, eval harness, observability bus, and security boundaries for AI features in a multi-tenant SaaS.
+Produce the AI Architecture Specification: the selected feature pattern, applicable services, evaluation, observability and security boundaries for the project's AI features, including tenant isolation where applicable.
 
 ## Execution Steps
 
-1. Verify HLD.md, Multi_Tenancy_Architecture_Spec.md, AI_Feature_PRD_Spec.md, AI_Data_And_Knowledge_Base_Spec.md exist.
+1. Verify the approved HLD, AI feature requirements and data specification. Read the multi-tenancy specification when tenant isolation applies.
 2. Invoke `logic.prompt`.
 3. Review with the architect, AI lead, and security lead. Promote ADR seeds via `09-governance-compliance/05-architecture-decision-records`.
 

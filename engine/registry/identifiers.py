@@ -55,7 +55,8 @@ class IdentifierRegistry:
              "title": e.title, "links": list(e.links)}
             for e in self._entries.values()
         ]
-        _yaml.dump({"identifiers": items}, path.open("w", encoding="utf-8"))
+        with path.open("w", encoding="utf-8") as stream:
+            _yaml.dump({"identifiers": items}, stream)
 
     def __len__(self) -> int:
         return len(self._entries)

@@ -1,8 +1,10 @@
 # HLD AI Mode (addendum)
 
-When the system under design ships AI features, the generic HLD MUST add the following viewpoints. Treat each as required HLD content; cross-link to the dedicated AI Architecture Spec at `03-design-documentation/11-ai-architecture-spec/` for full detail.
+For each proposed feature compare a simple baseline with the proposed method on the same users, input and decision. Record which viewpoints apply. A local classifier or ranker needs a model version, representative evaluation, observability, access controls and fallback. External providers, embedding stores and prompts enter the design only when the chosen feature actually uses them. The [AI architecture specification](../../11-ai-architecture-spec/SKILL.md) owns the implementation detail.
 
-## Required additional viewpoints
+For search, separate candidate retrieval from ranking. Measure how often a relevant item is present before ranking, alongside the chosen top-result quality measure. Include a query with no eligible results and an item whose permission changes between retrieval and display.
+
+## Viewpoints by feature
 
 1. **Model Gateway viewpoint** — sole egress for model provider calls; cost meter; content filter; fallback routing; tenant-claim enforcement.
 2. **Vector Store viewpoint** — per-tenant or namespaced; embedding model + version; freshness; encryption.
@@ -26,7 +28,7 @@ When the system under design ships AI features, the generic HLD MUST add the fol
   3.X.8 AI Security Boundaries
 ```
 
-For each subsection, summarise the decision and link to the AI Architecture Spec for the detail. Do not duplicate the AI Architecture Spec content here.
+For each applicable subsection, summarise the decision and link to the AI Architecture Spec for the detail. Do not duplicate the AI Architecture Spec content here.
 
 ## When to fork the doc
 

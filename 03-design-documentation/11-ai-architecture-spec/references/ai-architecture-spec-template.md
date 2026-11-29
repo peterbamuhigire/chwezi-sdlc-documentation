@@ -1,5 +1,8 @@
 # AI Architecture Spec Template
 
+Use the feature-pattern map to decide which sections need a component. Record why a provider gateway, vector store or prompt registry is inapplicable for a local predictor or ranker. Carry its version, evaluation, actual access boundary, monitoring and fallback through the spec.
+
+
 ## 1. AI Plane Diagram
 
 ```mermaid

@@ -24,6 +24,8 @@ metadata:
 | Approved vision and scope | Phase 01 decisions | Required | Stop if system boundary or purpose is disputed. |
 | Known actors, external systems and constraints | Project context and subject-matter owners | Required | Show unknown interfaces as open issues, not facts. |
 
+For the Phase 03 handoff, select one critical journey, its current control, the user-visible effect of failure and the demand or time constraint that could change the proposed boundary. Preserve the source and status of each input. Assign an owner to the first assumption the design team must check.
+
 ## Workflow
 
 1. Read the named inputs and confirm their approval, version and unresolved decisions.

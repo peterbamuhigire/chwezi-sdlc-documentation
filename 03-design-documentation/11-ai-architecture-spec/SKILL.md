@@ -37,7 +37,7 @@ metadata:
 
 | Artefact | Consumer | Observable acceptance condition |
 |---|---|---|
-| AI Architecture Specification and ADR seeds | AI, data, service, security, test and operations teams | Each feature maps to a justified pattern; gateway, data boundary, evaluation, fallback, observability, cost and tenancy controls have testable contracts. |
+| AI Architecture Specification and ADR seeds | AI, data, service, security, test and operations teams | Each feature maps to a justified pattern; data boundaries, evaluation, fallback and observability have testable contracts, as do any applicable provider, cost and tenancy controls. |
 
 ## Evidence Produced
 
@@ -96,7 +96,7 @@ The AI-distinctive architecture artefact. Sits alongside the multi-tenancy spec 
 
 ### Step 1: Read context
 
-Read HLD, multi-tenancy spec, AI feature PRD spec, AI data spec. Identify in-scope AI features, models, patterns, and the tenant boundaries.
+Read the HLD, AI feature PRD, AI data spec and, for a tenant system, its multi-tenancy spec. Identify in-scope AI features, models, patterns, and the tenant boundaries.
 
 ### Step 2: Declare the AI plane
 
@@ -105,7 +105,11 @@ model/system/input/output boundaries, human control, consent/notice, drift
 signals, staged promotion, rollback and re-promotion criteria. Use the
 oversight reference before selecting a runtime pattern.
 
-The AI plane is a sub-set of the application plane plus a small set of dedicated control-plane services:
+Choose the pattern using Step 3 before placing services. For a local predictor or ranker, trace inputs, versioned artefact, evaluation, serving and fallback. Show the external model gateway only for provider calls, the vector store only for embedding-backed retrieval, and the prompt registry only for prompt-driven features. In the document's fixed sections, mark unused components inapplicable with the reason. Apply the matching detail from Steps 4 to 10.
+
+For retrieval and ranking, compare a simple baseline on the same eligible queries. Separate candidate coverage from ranking quality and include revoked or absent results. Select user-visible latency, quality and access measures and assign staged rollout and rollback to their owners.
+
+Possible services include:
 
 - **Model Gateway** (control plane) — single egress for model-provider calls; carries auth, tenant-id propagation, per-tenant rate limit, cost meter, request/response log, content-filter, fallback routing.
 - **Prompt Registry** (control plane) — versioned prompts, change-control, regression-test attachment.
@@ -125,7 +129,7 @@ For each AI feature select the pattern:
 | RAG | grounding in customer data | gateway + retrieval + reranker + prompt + model + citation post-processor |
 | Agent | multi-step, tool-using, planned | gateway + planner + tool catalogue + executor + audit log + per-step approval UI |
 | Fine-tune | repetitive narrow task, cost reduction | training pipeline + model artefact + eval suite + rollback artefact |
-| Classical ML | structured prediction | feature store + model artefact + monitoring |
+| Classical ML | structured prediction | versioned features, model artefact and monitoring, with a feature store when justified |
 
 State the verdict per feature with rejected alternatives.
 
@@ -152,11 +156,11 @@ Versioned, tagged, changes proposed via PR with regression eval attached. State 
 
 ### Step 7: Specify the Eval Harness in architecture terms
 
-The eval harness is a first-class production system, not a notebook. State: dataset store, judge-LLM, CI gate hook, scheduled regression, alerting on score drop.
+The eval harness is a first-class production system, not a notebook. State: dataset and labels, scoring method appropriate to the task, CI gate hook, scheduled regression, alerting on score drop.
 
 ### Step 8: Specify observability
 
-AI-specific signals: tokens in/out per request, model latency per provider, fallback rate, abstention rate, citation rate, judge-LLM score, cost per tenant per feature, content-filter trips, red-team alerts.
+Trace serving latency, fallback, data drift and feature quality to the user outcome. For a ranker, examine candidate coverage, ranking quality and visibility failures. For generative features, add applicable measures such as token use, abstention, grounded citations and provider cost.
 
 ### Step 9: Specify security boundaries
 
@@ -164,11 +168,11 @@ AI-specific signals: tokens in/out per request, model latency per provider, fall
 - Sandboxing of tool execution.
 - Egress allow-list at the gateway.
 - Secrets handling: never in prompts; tool-side fetch via tenant-id claim.
-- Cross-tenant retrieval prohibition enforced at the gateway.
+- Enforce current permissions at retrieval and before serving protected output. For tenant data, enforce tenant scope even when there is no external provider. Apply the prompt, tool and gateway controls above when those boundaries exist.
 
 ### Step 10: Emit ADR seeds
 
-ADR seeds: model choice per feature, RAG-vs-fine-tune, vector store choice, eval threshold, abstain policy, content filter, fallback policy.
+Seed ADRs for decisions the design actually makes. Capture the baseline, quality threshold, operational limit and fallback. Add retrieval, store, prompt or provider decisions where the selected pattern uses them.
 
 ### Step 11: Write the spec
 
