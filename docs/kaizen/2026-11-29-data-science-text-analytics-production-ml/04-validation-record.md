@@ -63,3 +63,9 @@ Repeat revisions: 1aac16bd732f907e010496f3aa0f7afbc7b8351e, 62778a732da52903aeea
 - final, test-destructive-bash-gate, exit 1. FAIL — ordinary source-to-destination refspec is allowed (expected exit 0, got 2)
 
 Portable-path findings in existing auto-agents files and the destructive-hook fixture came from the pinned original. Kernel coverage is reported separately from these failures. Root tests, traceability controls and document assembly ran in addition to kernel tests.
+
+## Operator presentation retest
+
+The focused Community suite passed 25/25. An independent browser test reproduced all four corrected actions and rate displays at 320 CSS pixels, desktop width and 200% equivalent. The action remained visible without horizontal overflow. Some long site names wrap within words at 320 pixels. Exact counts remain in the accessible table. A representative supervisor and assistive-technology session remain unassessed.
+
+For the default 5,058-byte report, the first 320-pixel Chrome run recorded DOMContentLoaded at 4,896 ms. A repeat across 320, 360 and 1,280 CSS pixels (five new pages per width) measured 14.2–146.9 ms, with the full action in view on all 15. The one-second local budget was exceeded on the initial observation. These timings exclude browser process startup and do not establish production network performance.

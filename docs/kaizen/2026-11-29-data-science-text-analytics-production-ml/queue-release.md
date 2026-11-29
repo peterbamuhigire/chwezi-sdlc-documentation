@@ -4,7 +4,7 @@ Keep staffed review. The shift supervisor can contact site leads about unresolve
 
 **FR-001 · Understand the next shift.** For business goal BG-001, design ADR-001 puts the action first, then the site comparison, counts and missing outcomes. TC-001 checks the generated report. Known 48-hour resolutions were 9/15, then 15/30. Eligible counts were 16 and 32. Both sites improved. Inspect the site mix before changing staffing.
 
-**FR-002 · Complete the allocation unaided.** In TC-002 a representative supervisor opens the offline report, identifies both site trends and missing outcomes, then chooses a follow-up. Record task completion and errors on a 320 CSS-pixel screen. The local opening budget is one second and 40 KiB. Browser checks passed. The supervisor trial remains open.
+**FR-002 · Complete the allocation unaided.** In TC-002 a representative supervisor opens the offline report, identifies both site trends and missing outcomes, then chooses a follow-up. Record task completion and errors on a 320 CSS-pixel screen. The local opening budget is one second and 40 KiB. Layout passed. One local opening exceeded the time budget. The supervisor trial remains open.
 
 **On a model failure.** The operations lead keeps the staffed rule. Engineering restores the known-good model or rule, replays the original decisions and separately adds delayed outcomes. Record immutable data, features, model and threshold, missed priorities and total reviews against shift capacity.
 
