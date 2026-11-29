@@ -174,14 +174,9 @@ Keep a same-process view recreation as a control. In a separate case, deliver th
 
 Generate test cases for non-functional requirements: Performance tests from SRS Section 3.3 (response time, throughput, capacity), Security tests from SRS Section 3.5.3 (authentication, authorization, data protection). Each NFR test case shall include measurable acceptance thresholds.
 
-For a performance requirement that depends on algorithm choice, cite the
-requirement and architecture decision in each affected case. Record the
-fixture, input sizes and distributions, environment, warm-up and repetitions.
-Check exactness or the agreed approximation against an independent oracle
-before interpreting performance. Measure construction or reload and steady-state
-queries separately when callers experience both. Report elapsed time and the
-memory measure against their own thresholds, then attach the revision and
-result to the release record.
+For algorithm-dependent budgets, link the NFR, ADR, oracle-first test and
+release decision. Separate build and query measurements. Follow the [worked
+trace](../../docs/kaizen/2026-11-29-practical-algorithm-engineering/02-trial-design.md).
 
 ### Step 7: Define Test Data Requirements
 
