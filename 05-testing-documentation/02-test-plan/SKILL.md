@@ -164,6 +164,8 @@ For each functional requirement extracted in Step 2, generate one or more test c
 
 For a native app that sends a consequential request, add a case where the service completes it but the app loses the acknowledgement. Reopen the same user journey after replacing the process. Pair the visible outcome with an independent count and identity check at the service. Write separate test rows for each supported platform and distinguish simulator, emulator and physical device evidence.
 
+Keep a same-process view recreation as a control. In a separate case, deliver the earlier search or write response after a different item becomes current. State which item the user must see and which service record must exist. A passing count alone can conceal a wrong-item receipt. Preserve approved requirement IDs when linking tests. See the [mobile trial and decision record](../../docs/kaizen/2026-11-29-native-mobile-engineering/02-trial-design.md).
+
 ### Step 6: Generate Non-Functional Test Cases
 
 Generate test cases for non-functional requirements: Performance tests from SRS Section 3.3 (response time, throughput, capacity), Security tests from SRS Section 3.5.3 (authentication, authorization, data protection). Each NFR test case shall include measurable acceptance thresholds.
