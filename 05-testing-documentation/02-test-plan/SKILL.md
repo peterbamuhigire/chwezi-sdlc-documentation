@@ -162,6 +162,8 @@ Establish the test case format using the nine normative 29119-3 fields: TC-ID, O
 
 For each functional requirement extracted in Step 2, generate one or more test cases. Each test case shall define preconditions, sequential steps, and a deterministic expected result. Group test cases by SRS feature (Section 3.2.x subsections). When the SRS carries FR-DOCNUM items, instantiate TC-DOCNUM-001 to TC-DOCNUM-020 from the document numbering standard with project data; at minimum contiguity under concurrency, rollback burns no number, replay returns the same number, void keeps its number, draft delete leaves no gap and history untouched after migration.
 
+For a native app that sends a consequential request, add a case where the service completes it but the app loses the acknowledgement. Reopen the same user journey after replacing the process. Pair the visible outcome with an independent count and identity check at the service. Write separate test rows for each supported platform and distinguish simulator, emulator and physical device evidence.
+
 ### Step 6: Generate Non-Functional Test Cases
 
 Generate test cases for non-functional requirements: Performance tests from SRS Section 3.3 (response time, throughput, capacity), Security tests from SRS Section 3.5.3 (authentication, authorization, data protection). Each NFR test case shall include measurable acceptance thresholds.
