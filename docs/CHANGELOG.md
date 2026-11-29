@@ -1,3 +1,7 @@
+# 29 November 2026 — algorithm performance acceptance
+
+The Phase 05 test plan connects workload measurements to the requirement, architecture decision and correctness oracle. The [cancellation lookup trial](kaizen/2026-11-29-practical-algorithm-engineering/02-trial-design.md) records observed results and the open device gate.
+
 # 29 November 2026 — native mobile engineering
 
 ## 29 November 2026 — data science and production ML

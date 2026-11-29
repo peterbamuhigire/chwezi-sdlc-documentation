@@ -174,6 +174,10 @@ Keep a same-process view recreation as a control. In a separate case, deliver th
 
 Generate test cases for non-functional requirements: Performance tests from SRS Section 3.3 (response time, throughput, capacity), Security tests from SRS Section 3.5.3 (authentication, authorization, data protection). Each NFR test case shall include measurable acceptance thresholds.
 
+For algorithm-dependent budgets, link the NFR, ADR, oracle-first test and
+release decision. Separate build and query measurements. Follow the [worked
+trace](../../docs/kaizen/2026-11-29-practical-algorithm-engineering/02-trial-design.md).
+
 ### Step 7: Define Test Data Requirements
 
 For each test case group, define the test data required: data entities, volume, generation method (manual, scripted, anonymized production data), and precondition data state. Identify shared test data dependencies across test case groups.

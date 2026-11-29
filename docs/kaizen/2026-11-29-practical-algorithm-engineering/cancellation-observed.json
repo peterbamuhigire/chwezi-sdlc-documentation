@@ -1,0 +1,241 @@
+{
+  "runtime": "3.13.7",
+  "platform": "Windows",
+  "seed": 1129,
+  "warmups": 1,
+  "samples_per_row": 5,
+  "exhaustive_assertions": 484,
+  "compared_workload_answers": 6000,
+  "limit_ns": 100000000,
+  "limit_bytes": 4194304,
+  "measurements": [
+    {
+      "size": 300,
+      "shape": "mixed",
+      "build": {
+        "samples_ns": [
+          11000,
+          9100,
+          7900,
+          7400,
+          7500
+        ],
+        "median_ns": 7900,
+        "peak_bytes": 10504
+      },
+      "query": {
+        "samples_ns": [
+          183800,
+          177500,
+          380600,
+          574500,
+          294000
+        ],
+        "median_ns": 294000,
+        "peak_bytes": 8672
+      },
+      "scan_query": {
+        "samples_ns": [
+          4434200,
+          4105000,
+          5704900,
+          21003600,
+          4009300
+        ],
+        "median_ns": 4434200,
+        "peak_bytes": 8672
+      },
+      "indexed_within_budget": true
+    },
+    {
+      "size": 300,
+      "shape": "duplicates-mostly-misses",
+      "build": {
+        "samples_ns": [
+          7200,
+          6900,
+          6800,
+          6700,
+          6500
+        ],
+        "median_ns": 6800,
+        "peak_bytes": 776
+      },
+      "query": {
+        "samples_ns": [
+          179000,
+          183500,
+          180500,
+          173200,
+          176700
+        ],
+        "median_ns": 179000,
+        "peak_bytes": 8672
+      },
+      "scan_query": {
+        "samples_ns": [
+          5560300,
+          6031300,
+          5957200,
+          7041200,
+          4764400
+        ],
+        "median_ns": 5957200,
+        "peak_bytes": 8672
+      },
+      "indexed_within_budget": true
+    },
+    {
+      "size": 3000,
+      "shape": "mixed",
+      "build": {
+        "samples_ns": [
+          75000,
+          72600,
+          75500,
+          77600,
+          77000
+        ],
+        "median_ns": 75500,
+        "peak_bytes": 164104
+      },
+      "query": {
+        "samples_ns": [
+          162000,
+          142400,
+          139700,
+          135300,
+          141100
+        ],
+        "median_ns": 141100,
+        "peak_bytes": 8672
+      },
+      "scan_query": {
+        "samples_ns": [
+          43871600,
+          42218200,
+          44840900,
+          42157300,
+          42113500
+        ],
+        "median_ns": 42218200,
+        "peak_bytes": 8672
+      },
+      "indexed_within_budget": true
+    },
+    {
+      "size": 3000,
+      "shape": "duplicates-mostly-misses",
+      "build": {
+        "samples_ns": [
+          48800,
+          50700,
+          48300,
+          47300,
+          49600
+        ],
+        "median_ns": 48800,
+        "peak_bytes": 776
+      },
+      "query": {
+        "samples_ns": [
+          182600,
+          167500,
+          158000,
+          170500,
+          172500
+        ],
+        "median_ns": 170500,
+        "peak_bytes": 8672
+      },
+      "scan_query": {
+        "samples_ns": [
+          58055700,
+          60890300,
+          51756800,
+          52471100,
+          67535000
+        ],
+        "median_ns": 58055700,
+        "peak_bytes": 8672
+      },
+      "indexed_within_budget": true
+    },
+    {
+      "size": 30000,
+      "shape": "mixed",
+      "build": {
+        "samples_ns": [
+          4078100,
+          1814100,
+          1817200,
+          1877500,
+          1768800
+        ],
+        "median_ns": 1817200,
+        "peak_bytes": 2621704
+      },
+      "query": {
+        "samples_ns": [
+          126100,
+          138900,
+          182800,
+          260500,
+          245400
+        ],
+        "median_ns": 182800,
+        "peak_bytes": 8672
+      },
+      "scan_query": {
+        "samples_ns": [
+          510866800,
+          477513500,
+          449883000,
+          478726800,
+          450667000
+        ],
+        "median_ns": 477513500,
+        "peak_bytes": 8672
+      },
+      "indexed_within_budget": true
+    },
+    {
+      "size": 30000,
+      "shape": "duplicates-mostly-misses",
+      "build": {
+        "samples_ns": [
+          3519700,
+          550600,
+          530200,
+          603900,
+          2422200
+        ],
+        "median_ns": 603900,
+        "peak_bytes": 776
+      },
+      "query": {
+        "samples_ns": [
+          116600,
+          281300,
+          128000,
+          116900,
+          104300
+        ],
+        "median_ns": 116900,
+        "peak_bytes": 8672
+      },
+      "scan_query": {
+        "samples_ns": [
+          652039400,
+          698448400,
+          532369200,
+          534535900,
+          566673300
+        ],
+        "median_ns": 566673300,
+        "peak_bytes": 8672
+      },
+      "indexed_within_budget": true
+    }
+  ]
+}
