@@ -61,6 +61,18 @@ revision. Compare elapsed time and memory with their respective thresholds.
 | TC-002 | NFR-001, ADR-001 | Compare 300, 3,000 and 30,000 entries with mixed hits/misses and duplicate-heavy mostly-miss lookups. Seed 1129 plus size for the mixed shape. Require every measured build and warm query sample to be at most 100 ms and the separate traced allocation peaks at most 4 MiB. | 6/6 fixture shapes met both indexed budgets on the engineering host. |
 | TC-003 | NFR-002, ADR-001 | On the approved baseline kiosk, start at the scanner view, scan a cancellation ID and observe the exact current result. Inject a stale and an unavailable snapshot and check the owner's recovery rule. | `NOT_ASSESSED`. Target, device time budget and recovery rule await the product owner. |
 
+### Scope the workflow receipt and its reuse
+
+If the choice could change a user-path budget, compare both options on the
+same workload through the complete request. Include setup, recovery or I/O
+when they affect that path. Record separately which stages and quantities
+each result describes, the implementation revision and the result locator.
+
+When a material input, workload or guarantee changes, identify the
+requirement, decision, tests and release evidence to reopen. Keep the old
+observation as evidence for its original scope. Recheck the affected
+acceptance before using it for the changed scope.
+
 ## Phase 06 release disposition
 
 **No-Go for kiosk release.** The internal calculation passed its own
