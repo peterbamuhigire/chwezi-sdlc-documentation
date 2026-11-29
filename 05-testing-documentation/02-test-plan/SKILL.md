@@ -146,7 +146,7 @@ Read `SRS_Draft.md` and `Test_Strategy.md` from `projects/<ProjectName>/<phase>/
 
 ### Step 2: Extract Testable Requirements
 
-Parse SRS Section 3.2 and extract every "shall" statement as a testable requirement. Assign each requirement a unique identifier (e.g., REQ-FUNC-001). Log the total count of extracted requirements.
+Parse SRS Section 3.2 and extract every "shall" statement as a testable requirement. Keep approved requirement IDs. For an unnumbered statement, assign a collision-free local ID and cite its source section. Log the total count of extracted requirements.
 
 ### Step 3: Map Acceptance Criteria
 

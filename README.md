@@ -2,6 +2,8 @@
 
 Use this engine to turn a project decision into a requirement, a test and a record of what happened. Its 160 skills cover the software lifecycle from the product brief to deployment and audit. A Python kernel checks project documents at phase gates and builds a styled DOCX.
 
+For a phone app that must recover a reservation after a lost reply, start with the [test plan](05-testing-documentation/02-test-plan/SKILL.md) and see how the [mobile acceptance cases](docs/kaizen/2026-11-29-native-mobile-engineering/02-trial-design.md) link the user requirement, architecture decision and observable outcome.
+
 For a conventional project, start with [project setup](#start-here) or [find the document you need](#find-the-right-skill).
 For an AI feature or an AI-assisted change, follow the [worked cases](#worked-ai-and-software-cases).
 Each case links the requirement to its evidence and decision. Missing approvals or measurements remain open.

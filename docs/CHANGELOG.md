@@ -1,5 +1,10 @@
 # Delivery specialist responsibilities
 
+## 29 November 2026 — native mobile engineering
+
+The Phase 05 executable test-plan instructions use the project document tree and trace the approved requirement to separate mobile runtime observations. [Cycle record](../docs/kaizen/2026-11-29-native-mobile-engineering/00-scope.md).
+
+
 Added the [software delivery specialist guide](delivery-specialists.md) to the documentation pipeline.
 
 # Cross-machine delivery evidence - 2026-11-18
