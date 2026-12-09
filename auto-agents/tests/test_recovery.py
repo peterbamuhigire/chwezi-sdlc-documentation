@@ -144,8 +144,17 @@ class RecoveryTests(unittest.TestCase):
         (self.root / self.cfg['plan']).write_text('# Different scope\n')
         git(self.root, 'add', self.cfg['plan'])
         git(self.root, 'commit', '-qm', 'revise intended outcome')
-        self.assertEqual(self.run_driver(resume=True), 2)
-        self.assertEqual((self.base / 'run-codex.json').read_bytes(), journal)
+        self.run_driver(resume=True)
+        # 2.7.0 (R1): the committed change is an amendment. The saved operation resolves under the
+        # intent it was launched with; the amendment is adopted only afterwards, at a slice boundary.
+        state = json.loads((self.base / 'run-codex.json').read_bytes())
+        self.assertEqual(state['run_id'], json.loads(journal)['run_id'])
+        lines = [json.loads(line) for line in (self.base / 'events.jsonl').read_text().splitlines()]
+        names = [e['event'] for e in lines]
+        self.assertIn('owner_amendment_seen', names)
+        receipts = [i for i, n in enumerate(names) if n.endswith('_receipt')]
+        if 'owner_amendment_adopted' in names and receipts:
+            self.assertLess(receipts[0], names.index('owner_amendment_adopted'))
 
     def test_adapters_preserve_explicit_arguments_and_add_no_bypass(self):
         import driver
