@@ -160,13 +160,19 @@ class RecoveryTests(unittest.TestCase):
         import driver
         with patch.object(driver, 'executable', side_effect=lambda name: name):
             pre={'skills':'preload','subagents':'inherit'}
-            self.assertEqual(driver.agent_command({**pre,'runner':'codex','runner_args':['--json']}), ['codex','exec','--json','-'])
+            self.assertEqual(driver.agent_command({**pre,'runner':'codex','runner_args':['--json']}), ['codex','exec','--model','gpt-6.3-astra','--json','-'])
+            for args in (['-m','custom'], ['--model=custom'], ['--model','custom'], ['-mcustom'],
+                         ['-c','model="custom"'], ['--config=model="custom"'], ['-p','owner'], ['--profile=owner']):
+                with self.subTest(args=args):
+                    cfg={**pre,'runner':'codex','runner_args_by_runner':{'codex':args}}
+                    self.assertEqual(driver.agent_command(cfg), ['codex','exec',*args,'-'])
+            self.assertEqual(driver.codex_model_args(['-c','model_reasoning_effort="medium"']), ['--model','gpt-6.3-astra'])
             self.assertEqual(driver.agent_command({**pre,'runner':'claude','runner_args':['--output-format','json']}), ['claude','-p','--output-format','json'])
             cfg={**pre,'runner':'claude','runner_args_by_runner':{'codex':['--model','example-model'],'claude':[]}}
             self.assertEqual(driver.agent_command(cfg), ['claude','-p'])
             # Defaults (skills=on-demand, subagents=economy) insert only the skill profile and, for Claude,
             # the subagent file, before the owner's arguments. Codex has no subagent arguments.
-            self.assertEqual(driver.agent_command({'runner':'codex','runner_args':['--json']}), ['codex','exec','-p',driver.CODEX_SKILL_PROFILE,'--json','-'])
+            self.assertEqual(driver.agent_command({'runner':'codex','runner_args':['--json']}), ['codex','exec','-p',driver.CODEX_SKILL_PROFILE,'--model','gpt-6.3-astra','--json','-'])
             argv=driver.agent_command({'runner':'claude','runner_args':['--output-format','json']})
             self.assertEqual((argv[:3], argv[4], argv[6:]), (['claude','-p','--settings'], '--agents', ['--output-format','json']))
             self.assertTrue(argv[3].endswith('skills-on-demand.claude.json'))

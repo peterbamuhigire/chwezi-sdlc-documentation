@@ -12,6 +12,14 @@ Read this before you update another copy of the runner tools: the community copy
 
 The community copy (`chwezi-engine-agents`) was at 2.2.7 on 19 Nov 2026, so it lacks every entry below.
 
+## 2.7.1 (12 Dec 2026): default Codex runs to GPT-6.3 Astra
+
+- **Why:** Peter selected Astra 6.3 for Codex. Unpinned projects previously inherited different host defaults.
+- **What:** The Codex adapter supplies `--model gpt-6.3-astra` when the runner arguments supply neither a model nor a profile. Explicit selections, Claude, permissions and effort stay under owner control.
+- **Tests:** The adapter regression in `tests/test_recovery.py` covers both skill modes, explicit model flags, configuration overrides, profiles and Claude isolation.
+- **Files:** `driver.py`, `tests/test_recovery.py`, `README.md`, `CHANGES.md`, `manifest.json`.
+- **Porting notes:** Propagate with drivers stopped. Review project-owned Codex pins separately because they override this default.
+
 ## 2.7.0 (10 Dec 2026): field changes R1–R14 from the token-economy study
 
 - **Why:** the study *Token economy of agentic delivery* (paper v2.0, 6 Dec 2026, Table R1) measured 22 days of Jidoka and Kaizen runs on five PCs and proposed fourteen changes, each with its field evidence and the measure that would show it worked:

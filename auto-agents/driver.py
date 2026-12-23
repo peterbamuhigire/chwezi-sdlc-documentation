@@ -205,12 +205,25 @@ def managed_args(cfg, write=False):
     """Arguments the runner inserts before the owner's own (skills, then subagents)."""
     return [*skill_args(cfg,write),*subagent_args(cfg,write)]
 
+def codex_model_args(args):
+    """Leave explicit model selections and owner profiles in control."""
+    for i, arg in enumerate(args):
+        if arg in ('--model', '--profile') or arg.startswith(('--model=', '--profile=', '-m', '-p')):
+            return []
+        if arg in ('-c', '--config'):
+            value = args[i+1] if i+1 < len(args) else ''
+        elif arg.startswith(('-c', '--config=')):
+            value = arg.removeprefix('--config=').removeprefix('-c').lstrip('=')
+        else:
+            continue
+        if value.partition('=')[0].strip() == 'model':
+            return []
+    return ['--model', 'gpt-6.3-astra']
+
 def agent_command(cfg):
-    # No permission, sandbox, main-model or billing settings are overridden here; subagents=economy
-    # only defines the Explore subagent's model (opt out with "subagents": "inherit").
     args=cfg.get('runner_args_by_runner',{}).get(cfg['runner'],cfg.get('runner_args',[]))
     # Owner arguments come last so an explicit --settings/--profile/--agents still wins.
-    if cfg['runner']=='codex': return [executable('codex'),'exec',*managed_args(cfg),*args,'-']
+    if cfg['runner']=='codex': return [executable('codex'),'exec',*managed_args(cfg),*codex_model_args(args),*args,'-']
     return [executable('claude'),'-p',*managed_args(cfg),*args]
 
 def status_path(lane=None):

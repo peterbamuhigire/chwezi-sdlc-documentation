@@ -1,3 +1,7 @@
+## 29 November 2026 - Workflow acceptance evidence
+
+Phase 05 now links [workflow evidence](../05-testing-documentation/02-test-plan/references/workflow-evidence.md) to the original decision trace. It asks for comparable end-to-end evidence when a decision depends on the workflow budget, validates outcomes against the caller contract, and scopes earlier results when an assumption changes.
+
 # 29 November 2026 — algorithm performance acceptance
 
 The Phase 05 test plan connects workload measurements to the requirement, architecture decision and correctness oracle. The [cancellation lookup trial](kaizen/2026-11-29-practical-algorithm-engineering/02-trial-design.md) records observed results and the open device gate.
